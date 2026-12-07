@@ -1,0 +1,36 @@
+# Dependencias y salidas locales de la futura POC
+node_modules/
+.pnpm-store/
+.astro/
+dist/
+coverage/
+*.tsbuildinfo
+*.log
+
+# Credenciales y configuración privada
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.npmrc
+
+# macOS y herramientas locales
+.DS_Store
+.AppleDouble
+.LSOverride
+.idea/
+
+# Protección adicional: originales y respaldos deben permanecer fuera del repo
+original/
+backups/
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.gz
+*.sql
+*.dump
+*.bak

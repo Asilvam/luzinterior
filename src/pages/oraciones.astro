@@ -1,0 +1,72 @@
+---
+import SiteLayout from "../layouts/SiteLayout.astro";
+import links from "../content/prayer-links.json";
+import "../styles/prayer.css";
+---
+
+<SiteLayout
+  title="Oraciones · Luz Interior"
+  description="Índice de oraciones, plegarias y cadenas de oración de Luz Interior."
+  theme="prayer"
+  current="/oraciones/"
+>
+  <main id="contenido" class="prayers-page">
+    <div class="prayers-frame">
+      <div class="prayers-panel">
+        <header class="prayers-header">
+          <h1 class="sr-only">Oraciones y cadenas de oración</h1>
+          <img
+            class="prayers-cover"
+            src="/assets/oraciones/portada.jpg"
+            width="700"
+            height="500"
+            alt="Portada original de la sección de oraciones de Luz Interior"
+            fetchpriority="high"
+          />
+          <blockquote>
+            <p>
+              Cuando vayas a orar, entra en tu aposento y, después de cerrar la
+              puerta, ora a tu Padre, que está allí en lo secreto; y tu Padre,
+              que ve en lo secreto, te recompensará.
+            </p>
+            <p>
+              Y al orar, no charléis mucho como los gentiles, que se figuran que
+              por su palabrería van a ser escuchados. No seáis como ellos porque
+              vuestro Padre sabe lo que necesitáis antes de pedírselo.
+            </p>
+            <cite>Mateo 6, 5–8</cite>
+          </blockquote>
+          <img
+            class="prayers-title"
+            src="/assets/oraciones/titulo-cadenas.gif"
+            width="570"
+            height="47"
+            alt="Cadenas de oración"
+          />
+          <img
+            class="prayers-ornament"
+            src="/assets/oraciones/barra-original.gif"
+            width="335"
+            height="66"
+            alt=""
+          />
+        </header>
+
+        <nav class="prayers-directory" aria-labelledby="prayers-index-title">
+          <h2 id="prayers-index-title">Índice de oraciones</h2>
+          <ul>
+            {links.map((link) => (
+              <li>
+                <a href={link.href}>{link.label}</a>
+              </li>
+            ))}
+          </ul>
+          <p>
+            La oración por quienes sufren terremotos y desastres de la
+            naturaleza se abre en Sanación del Planeta.
+          </p>
+        </nav>
+      </div>
+    </div>
+  </main>
+</SiteLayout>

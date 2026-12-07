@@ -1,0 +1,129 @@
+.theme-prayer {
+  background: #5f9fc5 url("/assets/oraciones/fondo-original.jpg") repeat;
+  background-size: 210px 194px;
+}
+
+.theme-prayer .site-header,
+.theme-prayer .site-footer {
+  background: #1d4562 url("/assets/oraciones/fondo-original.jpg") repeat;
+}
+
+.prayers-page {
+  width: min(100% - 1.25rem, 920px);
+  margin: 1.4rem auto 3rem;
+}
+
+.prayers-frame {
+  padding: 12px;
+  border: 2px solid #233c56;
+  background: #527da0 url("/assets/oraciones/enrejado.jpg") repeat;
+  box-shadow: 0 12px 36px rgb(16 34 54 / 35%);
+}
+
+.prayers-panel {
+  padding: clamp(1rem, 4vw, 2.75rem);
+  border: 3px double #b9d9e5;
+  color: #172d43;
+  background: #79b6d2 url("/assets/oraciones/fondo-lectura.jpg") repeat;
+}
+
+.prayers-header {
+  text-align: center;
+}
+
+.prayers-cover {
+  width: min(100%, 700px);
+  margin: 0 auto 1.5rem;
+  border: 3px solid #38556c;
+}
+
+.prayers-header blockquote {
+  width: min(100%, 44rem);
+  margin: 1.2rem auto 1.8rem;
+  color: #141826;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1rem, 1.7vw, 1.12rem);
+  font-style: italic;
+  font-weight: 600;
+  line-height: 1.7;
+}
+
+.prayers-header blockquote p {
+  margin-bottom: 0.8rem;
+}
+.prayers-header cite {
+  display: block;
+  font-style: normal;
+  font-size: 0.85rem;
+}
+.prayers-title {
+  width: min(100%, 570px);
+  margin: 0 auto;
+}
+.prayers-ornament {
+  width: min(100%, 335px);
+  margin: 0.4rem auto 1.5rem;
+}
+
+.prayers-directory {
+  width: min(100%, 44rem);
+  margin: 0 auto;
+  padding: 1.5rem clamp(0.8rem, 3vw, 2rem);
+  border: 2px solid #517990;
+  background: rgb(236 247 249 / 83%);
+}
+
+.prayers-directory h2 {
+  color: #183c56;
+  text-align: center;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+.prayers-directory ul {
+  margin: 1rem 0 1.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+.prayers-directory li {
+  border-bottom: 1px solid rgb(23 60 86 / 22%);
+}
+
+.prayers-directory a {
+  display: block;
+  padding: 0.58rem 0.4rem;
+  color: #17364e;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.08rem;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+}
+
+.prayers-directory a:hover {
+  color: #fff;
+  background: #365e7b;
+}
+
+.prayers-directory > p {
+  margin: 1.4rem auto 0;
+  color: #28455b;
+  font-size: 0.8rem;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .prayers-page {
+    width: 100%;
+    margin: 0;
+  }
+  .prayers-frame {
+    padding: 5px;
+  }
+  .prayers-panel {
+    padding: 0.75rem;
+  }
+  .prayers-directory {
+    padding: 1.2rem 0.5rem;
+  }
+}

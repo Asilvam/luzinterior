@@ -1,0 +1,133 @@
+.pilot-reading {
+  padding: clamp(1rem, 5vw, 3.5rem) 1rem;
+  font-family: Georgia, serif;
+}
+.pilot-prayer {
+  background: #5f9fc5;
+  color: #141826;
+}
+.pilot-night {
+  background: #39327d url("/assets/piloto/fondo.jpg");
+  color: #f6f2ff;
+}
+.pilot-reading article {
+  box-sizing: border-box;
+  padding: clamp(1rem, 4vw, 2.5rem);
+  border: 3px double #ae995f;
+  line-height: 1.7;
+}
+.pilot-prayer article {
+  background: #d4e7ef;
+}
+.pilot-night article {
+  background: #262153;
+  border-color: #b8b3d2;
+}
+.pilot-reading img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1rem auto;
+}
+.pilot-reading a {
+  color: inherit;
+  text-decoration: underline;
+}
+.pilot-reading audio {
+  display: block;
+  width: min(100%, 24rem);
+}
+.pilot-verses {
+  margin-block-start: 1.5rem;
+}
+.pilot-verses span {
+  display: block;
+}
+
+.pilot-frame {
+  box-sizing: border-box;
+  width: min(100%, 54rem);
+  margin-inline: auto;
+  padding: clamp(3px, 1vw, 12px);
+  background: var(--frame-outer);
+}
+.pilot-frame-middle {
+  padding: clamp(3px, 1.2vw, 15px);
+  background: var(--frame-middle);
+}
+.pilot-frame-inner {
+  padding: clamp(4px, 1.8vw, 22px);
+  background: var(--frame-inner);
+}
+.pilot-prayer {
+  --frame-outer: #ae995f url("/assets/piloto/dorado.jpg");
+  --frame-middle: #9b8c57 url("/assets/piloto/enrejado.jpg");
+  --frame-inner: #5f9fc5 url("/assets/piloto/oracionstrip.jpg");
+}
+.pilot-night {
+  --frame-outer: #b8b3d2 url("/assets/piloto/gliterplateado.gif");
+  --frame-middle: #39327d url("/assets/piloto/strip.jpg");
+  --frame-inner: #5a51ad url("/assets/piloto/stripclaro.jpg");
+}
+@media (prefers-reduced-motion: reduce) {
+  .pilot-night {
+    --frame-outer: #b8b3d2;
+  }
+}
+
+.pilot-audio {
+  margin-block-start: 1.5rem;
+}
+.pilot-audio audio {
+  width: min(100%, 18rem);
+  margin-inline: auto;
+}
+.pilot-prayer-text {
+  overflow-wrap: anywhere;
+}
+
+.prayer-reading-back {
+  display: inline-block;
+  padding-block: 0.5rem;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+.pilot-reading .prayer-reading-cover {
+  max-inline-size: min(100%, 38rem);
+  max-block-size: 30rem;
+  object-fit: contain;
+  margin-block: 0.75rem 1rem;
+}
+.prayer-reading-title {
+  margin-block: 0.75rem 1.25rem;
+  text-align: center;
+  font-size: clamp(1.5rem, 1.15rem + 1.4vw, 2.25rem);
+  line-height: 1.18;
+  overflow-wrap: anywhere;
+}
+.pilot-reading .prayer-reading-title img {
+  margin-block: 0;
+}
+.prayer-reading .pilot-prayer-text,
+.pilot-verses {
+  max-inline-size: 65ch;
+  margin-inline: auto;
+  font-size: clamp(1.0625rem, 1rem + 0.3vw, 1.1875rem);
+  line-height: 1.65;
+}
+.prayer-reading .pilot-prayer-text img {
+  max-block-size: 24rem;
+  object-fit: contain;
+}
+.prayer-reading-collection .pilot-prayer-text a {
+  text-underline-offset: 0.18em;
+  text-decoration-thickness: 0.08em;
+}
+
+.prayer-paragraph-gap {
+  display: block;
+  block-size: 0.95em;
+}
+.prayer-reading .pilot-prayer-text img {
+  margin-block: 0.75rem;
+}

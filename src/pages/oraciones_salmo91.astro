@@ -1,0 +1,88 @@
+---
+import SiteLayout from "../layouts/SiteLayout.astro";
+import "../styles/restoration-pilot.css";
+const lines = [
+  "Tú que habitas al amparo del Altísimo,",
+  "que vives a la sombra del Omnipotente.",
+  "Di al Señor:",
+  "Refugio mío, alcázar mío, Dios mío, confío en ti.",
+  "El te librará de la red del cazador,",
+  "de la peste funesta.",
+  "Te cubrirá con sus plumas.",
+  "Bajo sus alas te refugiarás.",
+  "su brazo es escudo y armadura.",
+  "No temerás el espanto nocturno.",
+  "Ni la flecha que vuela de día.",
+  "Ni la peste que se desliza en las tinieblas.",
+  "Ni la epidemia que desbasta a mediodía.",
+  "Caerán a tu izquierda mil, diez mil a tu derecha:",
+  "a ti no te alcanzará.",
+  "Nada más mirar con tus ojos.",
+  "Veras la paga de los malvados.",
+  "Porque hiciste del Señor tu refugio.",
+  "Tomaste al Altísimo por defensa.",
+  "No se te acercará la desgracia.",
+  "Ni la plaga llegará hasta tu tienda.",
+  "Porque a los ángeles ha dado órdenes",
+  "para que te guarden en tus caminos.",
+  "Te llevarán en las palmas.",
+  "Para que tu pie no tropiece en la piedra.",
+  "Caminarás sobre áspides y víboras.",
+  "Pisotearás leones y dragones.",
+  "Se puso junto a mí: lo liberaré.",
+  "Lo protegeré porque conoce mi nombre.",
+  "Me invocará y lo escucharé.",
+  "Con él estaré en la tribulación.",
+  "Lo defenderé.",
+  "Lo glorificaré.",
+  "Lo saciaré de largos días.",
+  "Y le haré ver mi salvación.",
+];
+---
+
+<SiteLayout
+  title="Salmo 91 · Luz Interior"
+  description="Salmo 91, en Luz Interior."
+  theme="prayer"
+>
+  <main id="contenido" class="pilot-reading pilot-prayer">
+    <div class="pilot-frame">
+      <div class="pilot-frame-middle">
+        <div class="pilot-frame-inner">
+          <article>
+            <a href="/oraciones/">Volver al índice de Oraciones</a>
+            <h1>Salmo 91</h1>
+            <img
+              src="/assets/piloto/salmo91.jpg"
+              alt="Ilustración original del Salmo 91"
+              width="592"
+              height="424"
+            />
+            <div class="pilot-verses">
+              {lines.map((line) => (
+                <span>{line}</span>
+              ))}
+            </div>
+            <p>
+              FIAT LUX
+              <br />
+              FELILUXOR
+              <br />
+              FE Y FELICIDAD EN LA LUZ DE ORO
+              <br />
+              FUNDACIÓN AMON RA CHILE
+            </p>
+            <footer class="pilot-audio">
+              <audio
+                controls
+                preload="none"
+                aria-label="Música de acompañamiento"
+                src="/assets/piloto/daniellelicari_parisballade.wav"
+              ></audio>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </div>
+  </main>
+</SiteLayout>

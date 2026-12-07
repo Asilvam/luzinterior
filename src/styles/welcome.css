@@ -1,0 +1,307 @@
+:root {
+  --welcome-green: #103b28;
+  --welcome-gold: #d0a64f;
+  --welcome-ink: #2b1c0c;
+  --welcome-parchment: #f3e2ba;
+}
+
+.theme-welcome {
+  color: var(--welcome-ink);
+  background: var(--welcome-green) url("/assets/entrada/fondo-verde.jpg") repeat;
+}
+
+.theme-welcome .site-header {
+  background: #0b2b1d url("/assets/entrada/fondo-verde.jpg") repeat;
+  border-top: 10px solid var(--welcome-gold);
+  border-bottom: 3px solid #8b6427;
+}
+
+.theme-welcome .brand-subtitle,
+.theme-welcome .primary-nav a {
+  color: #f8e7b4;
+}
+
+.theme-welcome .primary-nav a:hover,
+.theme-welcome .primary-nav a[aria-current="page"] {
+  color: #1f321e;
+  background: #e7c46a;
+}
+
+.welcome-page {
+  width: min(100% - 1.5rem, 1180px);
+  margin: 2rem auto 3rem;
+  padding: 12px;
+  background: #886424 url("/assets/entrada/franja-dorada.gif") repeat-x top;
+  box-shadow: 0 16px 36px rgb(0 0 0 / 28%);
+}
+
+.welcome-frame {
+  min-width: 0;
+  padding: clamp(1.25rem, 4.8vw, 3.5rem);
+  border: 2px solid #e2bf6d;
+  background-image:
+    url("/assets/entrada/borde-dorado.jpg"),
+    url("/assets/entrada/borde-dorado.jpg"),
+    url("/assets/entrada/fondo-dorado.jpg");
+  background-position:
+    left top,
+    right top,
+    left top;
+  background-repeat: repeat-y, repeat-y, repeat;
+  background-size:
+    31px 81px,
+    31px 81px,
+    509px 141px;
+}
+
+.welcome-hero {
+  display: flex;
+  justify-content: center;
+  padding: clamp(0.8rem, 2vw, 1.5rem);
+  border: 1px solid #9a6828;
+  background: #805325 url("/assets/entrada/fondo-dorado.jpg") repeat;
+}
+
+.welcome-hero img {
+  width: min(100%, 581px);
+  height: auto;
+  border: 1px solid #593b1b;
+  box-shadow: 0 8px 24px rgb(32 19 6 / 30%);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.welcome-article {
+  width: min(100%, 78ch);
+  margin: 0 auto;
+  padding: clamp(1.5rem, 4vw, 3.5rem);
+  border: 1px solid #d5ae62;
+  color: #ffffcc;
+  background: #704719;
+  box-shadow: 0 10px 28px rgb(44 25 8 / 22%);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1rem, 1.45vw, 1.14rem);
+  line-height: 1.78;
+}
+
+.welcome-article section + section,
+.welcome-conclusion {
+  margin-top: clamp(2.25rem, 5vw, 4rem);
+  padding-top: 1.5rem;
+  border-top: 2px solid #d5ae62;
+}
+
+.welcome-article h2 {
+  margin-bottom: 1rem;
+  color: #fff1bc;
+  font-size: clamp(1.55rem, 3vw, 2rem);
+  font-style: italic;
+  font-weight: 500;
+  text-align: center;
+}
+
+.welcome-article p {
+  margin: 0 0 1rem;
+  text-align: left;
+}
+
+.welcome-article section:first-child p:first-of-type {
+  font-size: 1.12em;
+}
+
+.welcome-invocation {
+  margin: 1.5rem 0;
+  color: #ffe5a0;
+  font-size: 1.35rem;
+  letter-spacing: 0.12em;
+  text-align: center !important;
+}
+
+.welcome-quote-art {
+  display: flex;
+  justify-content: center;
+  margin: 1.5rem 0 0;
+}
+
+.welcome-quote-art img {
+  width: min(100%, 472px);
+  height: auto;
+}
+
+.welcome-conclusion p {
+  font-size: 0.9em;
+  line-height: 1.65;
+}
+
+.welcome-enter {
+  display: block;
+  width: fit-content;
+  margin: 1.5rem auto;
+}
+
+.welcome-enter img {
+  width: 188px;
+  height: auto;
+}
+
+.welcome-enter:focus-visible,
+.welcome-audio:focus-within {
+  outline: 3px solid #153b2b;
+  outline-offset: 4px;
+}
+
+.welcome-audio {
+  display: grid;
+  width: min(100%, 360px);
+  gap: 0.35rem;
+  margin: 2rem auto 0;
+  font-family: Verdana, Arial, sans-serif;
+  font-size: 0.84rem;
+  text-align: center;
+}
+
+.welcome-audio audio {
+  width: 100%;
+}
+
+.theme-welcome .site-footer {
+  background: #0b2b1d url("/assets/entrada/fondo-verde.jpg") repeat;
+}
+
+@media (max-width: 700px) {
+  .welcome-page {
+    width: 100%;
+    margin: 0 auto;
+    padding: 6px;
+  }
+
+  .welcome-frame {
+    padding: 1.1rem;
+    background-image: url("/assets/entrada/fondo-dorado.jpg");
+    background-repeat: repeat;
+    background-size: 509px 141px;
+  }
+
+  .welcome-hero {
+    padding: 0.35rem;
+  }
+
+  .welcome-article {
+    padding: 1.15rem;
+    font-size: 1rem;
+    line-height: 1.7;
+  }
+}
+
+/* Entrada: la misma familia visual que la bienvenida original. */
+.theme-welcome .entry-hero {
+  border: 8px solid #91692b;
+  color: var(--welcome-ink);
+  background: #c18b39 url("/assets/entrada/fondo-dorado.jpg") repeat;
+  box-shadow: 0 16px 36px rgb(0 0 0 / 28%);
+}
+
+.theme-welcome .entry-copy .eyebrow {
+  color: #3b4a25;
+}
+
+.theme-welcome .entry-copy h1 {
+  color: #572f11;
+}
+
+.theme-welcome .entry-copy .lead {
+  color: #302213;
+}
+
+.theme-welcome .entry-copy .button {
+  color: #fae9b7;
+  background: #174029;
+  border-color: #be9441;
+}
+
+.theme-welcome .entry-copy .button:hover {
+  background: #285b38;
+}
+
+.theme-welcome .entry-art {
+  padding: 0.45rem;
+  background: #7e5120;
+}
+
+.theme-welcome .entry-art img {
+  max-width: 581px;
+  margin-inline: auto;
+}
+
+/* La portada original presenta un marco dorado sobre un fondo verde oscuro. */
+.theme-entrance {
+  color: #f7e7b8;
+  background: #103b28 url("/assets/entrada/fondo-verde.jpg") repeat;
+}
+
+.theme-entrance .site-header,
+.theme-entrance .site-footer {
+  background: #0b2b1d url("/assets/entrada/fondo-verde.jpg") repeat;
+}
+
+.entrance-page {
+  display: grid;
+  min-height: min(82vh, 760px);
+  place-items: center;
+  padding: clamp(1rem, 3vw, 2.5rem);
+}
+
+.entrance-frame {
+  display: grid;
+  justify-items: center;
+  width: min(100%, 850px);
+  gap: 1.3rem;
+  padding: clamp(1rem, 3vw, 2.5rem);
+  border: 13px solid #bd9447;
+  outline: 2px solid #6b4719;
+  background: #ad7f35 url("/assets/entrada/fondo-dorado.jpg") repeat;
+  box-shadow:
+    inset 0 0 0 2px #e3c577,
+    0 18px 44px rgb(0 0 0 / 40%);
+}
+
+.entrance-frame img {
+  width: min(100%, 581px);
+  border: 2px solid #704b21;
+}
+
+.entrance-frame a {
+  padding: 0.7rem 1.5rem;
+  border: 2px solid #d2b466;
+  color: #f9e8b9;
+  background: #123b28;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.entrance-frame a:hover {
+  background: #245939;
+}
+
+@media (max-width: 600px) {
+  .entrance-page {
+    min-height: 70vh;
+    padding: 0.5rem;
+  }
+  .entrance-frame {
+    padding: 0.7rem;
+    border-width: 7px;
+  }
+}

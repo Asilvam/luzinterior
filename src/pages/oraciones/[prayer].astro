@@ -1,0 +1,81 @@
+---
+import SiteLayout from "../../layouts/SiteLayout.astro";
+import prayers from "../../content/restored-prayers.json";
+import "../../styles/restoration-pilot.css";
+
+export function getStaticPaths() {
+  return prayers.map((prayer) => ({
+    params: { prayer: prayer.slug },
+    props: { prayer },
+  }));
+}
+
+const { prayer } = Astro.props;
+const isCollection = prayer.slug.startsWith("index_");
+// Inline formatting can sit between breaks copied from the original tables.
+let content = prayer.content.replace(
+  /<br>(?:(?:\s|<\/?(?:b|strong|i|em|u|sup|sub)>)*<br>)+/g,
+  (run) =>
+    run.replace(/<br>/g, "") +
+    '<span class="prayer-paragraph-gap" aria-hidden="true"></span>',
+);
+content = content.replace(/^(?:\s|<br>)+|(?:\s|<br>)+$/g, "");
+---
+
+<SiteLayout
+  title={prayer.title + " · Luz Interior"}
+  description={prayer.title + ", Índice de Oraciones de Luz Interior."}
+  theme="prayer"
+>
+  <main
+    id="contenido"
+    class="pilot-reading pilot-prayer"
+    style={
+      prayer.background
+        ? { backgroundImage: `url('${prayer.background}')` }
+        : undefined
+    }
+  >
+    <div class="pilot-frame">
+      <div class="pilot-frame-middle">
+        <div class="pilot-frame-inner">
+          <article
+            class:list={[
+              "prayer-reading",
+              { "prayer-reading-collection": isCollection },
+            ]}
+          >
+            <a class="prayer-reading-back" href="/oraciones/">
+              Volver al índice de Oraciones
+            </a>
+            {prayer.image && (
+              <img
+                class="prayer-reading-cover"
+                src={prayer.image}
+                alt={`Ilustración original de ${prayer.title}`}
+              />
+            )}
+            {prayer.banner ? (
+              <h1 class="prayer-reading-title">
+                <img src={prayer.banner} alt={prayer.title} />
+              </h1>
+            ) : (
+              <h1 class="prayer-reading-title">{prayer.title}</h1>
+            )}
+            <div class="pilot-prayer-text" set:html={content} />
+            {prayer.audio && (
+              <footer class="pilot-audio">
+                <audio
+                  src={prayer.audio}
+                  controls
+                  preload="none"
+                  aria-label="Música de acompañamiento"
+                ></audio>
+              </footer>
+            )}
+          </article>
+        </div>
+      </div>
+    </div>
+  </main>
+</SiteLayout>

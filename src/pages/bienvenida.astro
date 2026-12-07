@@ -1,0 +1,87 @@
+---
+import SiteLayout from "../layouts/SiteLayout.astro";
+import content from "../content/bienvenida.json";
+import "../styles/welcome.css";
+---
+
+<SiteLayout
+  title="Bienvenidos a Luz Interior"
+  description="Bienvenida, propósito y camino espiritual de Luz Interior Amonra."
+  theme="welcome"
+  current="/bienvenida/"
+>
+  <main id="contenido" class="welcome-page">
+    <div class="welcome-frame">
+      <header class="welcome-hero">
+        <h1 class="sr-only">Bienvenidos a Luz Interior Amonra</h1>
+        <img
+          src="/assets/entrada/bienvenidos.jpg"
+          alt="Luz Interior Amonra · Bienvenidos, con el sol alado y el ojo egipcio"
+          width="581"
+          height="438"
+          fetchpriority="high"
+        />
+      </header>
+
+      <article class="welcome-article">
+        <section aria-labelledby="proposito-title">
+          <h2 id="proposito-title">Nuestro propósito</h2>
+          {content.proposito.map((paragraph) => (
+            <p>{paragraph}</p>
+          ))}
+        </section>
+
+        <section aria-labelledby="camino-title">
+          <h2 id="camino-title">El camino interior</h2>
+          {content.camino.map((paragraph) => (
+            <p>{paragraph}</p>
+          ))}
+          <p class="welcome-invocation">FIAT LUX</p>
+          <figure class="welcome-quote-art">
+            <img
+              src="/assets/entrada/mireino.jpg"
+              alt="Mi reino no es de este mundo; mi Reino es un reino del Espíritu y la Paz"
+              width="472"
+              height="203"
+              loading="lazy"
+            />
+          </figure>
+        </section>
+
+        <section aria-labelledby="reflexion-title">
+          <h2 id="reflexion-title">Reflexiones para la vida interior</h2>
+          {content.reflexion.map((paragraph) => (
+            <p>{paragraph}</p>
+          ))}
+        </section>
+
+        <section aria-labelledby="vida-title">
+          <h2 id="vida-title">Respeto por la vida</h2>
+          {content.vida.map((paragraph) => (
+            <p>{paragraph}</p>
+          ))}
+        </section>
+
+        <footer class="welcome-conclusion">
+          <p>{content.dedicatoria}</p>
+          <a class="welcome-enter" href="/luz-interior/">
+            <img
+              src="/assets/entrada/entrar-original.jpg"
+              alt="Entrar al portal de Luz Interior"
+              width="188"
+              height="90"
+              loading="lazy"
+            />
+          </a>
+          <div class="welcome-audio">
+            <label for="welcome-music">Música de bienvenida</label>
+            <audio id="welcome-music" controls preload="none">
+              <source src="/assets/entrada/la-califfa.wav" type="audio/wav" />
+              Tu navegador no admite la reproducción de audio.
+            </audio>
+          </div>
+        </footer>
+      </article>
+    </div>
+  </main>
+</SiteLayout>

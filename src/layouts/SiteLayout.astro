@@ -1,0 +1,63 @@
+---
+import "../styles/global.css";
+
+const { title, description, theme = "night", current } = Astro.props;
+
+const navigation = [
+  { label: "Inicio", href: "/" },
+  { label: "Bienvenida", href: "/bienvenida/" },
+  { label: "Portal", href: "/luz-interior/" },
+  { label: "Oraciones", href: "/oraciones/" },
+];
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#281d5d" />
+    <title>{title}</title>
+  </head>
+  <body class:list={["site", `theme-${theme}`]}>
+    <a class="skip-link" href="#contenido">
+      Saltar al contenido
+    </a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="/" aria-label="Luz Interior, inicio">
+          <img
+            src="/assets/portal/titulo-luz.gif"
+            alt=""
+            width="352"
+            height="49"
+          />
+          <span class="brand-subtitle">Red de Luz Interior · Amonra</span>
+        </a>
+        <nav class="primary-nav" aria-label="Navegación principal">
+          {navigation.map((item) => (
+            <a
+              href={item.href}
+              aria-current={current === item.href ? "page" : undefined}
+            >
+              {item.label}
+            </a>
+          ))}
+        </nav>
+      </div>
+    </header>
+    <slot />
+    <footer class="site-footer">
+      <img
+        src="/assets/portal/franja-emblema.gif"
+        alt=""
+        width="873"
+        height="95"
+        loading="lazy"
+      />
+      <p>Red de Luz Interior · La diferencia está en ti</p>
+    </footer>
+  </body>
+</html>

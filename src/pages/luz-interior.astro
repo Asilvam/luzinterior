@@ -1,0 +1,148 @@
+---
+import SiteLayout from "../layouts/SiteLayout.astro";
+import links from "../content/portal-links.json";
+import "../styles/portal.css";
+
+const invocation = [
+  [
+    "Desde el punto de Luz en la Mente de Dios,",
+    "Que Afluya luz a las mentes de los hombres,",
+    "Que la luz descienda a la tierra.",
+  ],
+  [
+    "Desde el Punto de Amor en el Corazón de Dios,",
+    "Que Afluya amor a los corazones de los hombres,",
+    "Que Cristo retorne a la Tierra.",
+  ],
+  [
+    "Desde el centro donde la Voluntad de Dios es conocida,",
+    "Que el propósito guíe a las pequeñas voluntades de los hombres,",
+    "El propósito que los Maestros conocen y sirven.",
+  ],
+  [
+    "Desde el centro que llamamos la raza de los hombres,",
+    "Que se realice el plan de Amor y de Luz,",
+    "Y selle la puerta donde se halla el mal.",
+  ],
+  ["Que la Luz, el Amor y el Poder Restablezcan el Plan en la Tierra."],
+  ["Por los siglos de los siglos.", "Así sea", "Amén"],
+];
+---
+
+<SiteLayout
+  title="Luz Interior de Amon Ra"
+  description="Portal de Luz Interior de Amon Ra: la Gran Invocación, oraciones y temas espirituales."
+  theme="night"
+  current="/luz-interior/"
+>
+  <main id="contenido" class="portal-page">
+    <div class="portal-gold-frame">
+      <div class="portal-inner">
+        <img
+          class="portal-top-banner"
+          src="/assets/portal/franja-original.gif"
+          width="868"
+          height="95"
+          alt="Ornamento dorado de Luz Interior"
+          fetchpriority="high"
+        />
+        <header class="portal-masthead">
+          <img
+            class="portal-candelabrum"
+            src="/assets/portal/candelabro.gif"
+            width="78"
+            height="268"
+            alt=""
+          />
+          <h1 class="portal-title">
+            <img
+              src="/assets/portal/titulo-luz.gif"
+              width="352"
+              height="49"
+              alt="Luz Interior"
+            />
+            <img
+              src="/assets/portal/titulo-amonra.gif"
+              width="385"
+              height="49"
+              alt="de Amon Ra"
+            />
+          </h1>
+          <img
+            class="portal-candelabrum"
+            src="/assets/portal/candelabro.gif"
+            width="78"
+            height="268"
+            alt=""
+          />
+        </header>
+
+        <section class="portal-invocation" aria-labelledby="invocation-title">
+          <img
+            class="portal-lotus"
+            src="/assets/portal/invocacion.gif"
+            width="272"
+            height="273"
+            alt="Flor de loto luminosa"
+          />
+          <h2 id="invocation-title">
+            <img
+              src="/assets/portal/titulo-invocacion.gif"
+              width="394"
+              height="35"
+              alt="La Gran Invocación"
+            />
+          </h2>
+          <blockquote>
+            {invocation.map((stanza) => (
+              <p>
+                {stanza.map((line) => (
+                  <span>
+                    {line}
+                    <br />
+                  </span>
+                ))}
+              </p>
+            ))}
+          </blockquote>
+          <img
+            class="portal-divider"
+            src="/assets/portal/barra-dorada.gif"
+            width="398"
+            height="11"
+            alt=""
+          />
+          <a class="portal-prayer-call" href="/oraciones/">
+            ¡Servicio de Oración!
+          </a>
+        </section>
+
+        <nav class="portal-directory" aria-label="Temas de Luz Interior">
+          <h2>Explora Luz Interior</h2>
+          <p>
+            El directorio conserva el orden y los temas del portal original.
+          </p>
+          <ul>
+            {links.map((link) => (
+              <li>
+                <a href={link.href}>{link.label}</a>
+                {link.href ===
+                  "https://www.luzinterior.org/index_tarea.html" && (
+                  <p>
+                    <a href="/tarea_saludo/">
+                      Leer Interpretación del saludo Namasté
+                    </a>
+                  </p>
+                )}
+              </li>
+            ))}
+          </ul>
+          <p class="portal-link-note">
+            Los temas que aún no forman parte de esta muestra abren su página en
+            el sitio original.
+          </p>
+        </nav>
+      </div>
+    </div>
+  </main>
+</SiteLayout>

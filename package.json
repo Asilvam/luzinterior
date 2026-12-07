@@ -1,0 +1,27 @@
+{
+  "name": "luzinterior-poc",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.25.1",
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro check && astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "lint": "eslint \"src/**/*.{astro,ts,js}\" eslint.config.mjs",
+    "format": "prettier --write \"src/**/*.{astro,css}\" \"*.{mjs,json}\"",
+    "format:check": "prettier --check \"src/**/*.{astro,css}\" \"*.{mjs,json}\""
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "astro": "^7.4.14",
+    "eslint": "^10.16.0",
+    "eslint-plugin-astro": "^3.2.3",
+    "prettier": "^3.10.1",
+    "prettier-plugin-astro": "^1.1.2",
+    "typescript": "^6.0.3"
+  }
+}

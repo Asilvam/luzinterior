@@ -1,0 +1,189 @@
+.theme-night {
+  background: #1e144e url("/assets/portal/fondo-original.jpg") repeat;
+  background-size: 150px 150px;
+}
+
+.theme-night .site-header,
+.theme-night .site-footer {
+  background: #1a133f url("/assets/portal/violeta-mosaico.jpg") repeat;
+}
+
+.portal-page {
+  width: min(100% - 1.25rem, 1060px);
+  margin: 1.25rem auto 3rem;
+}
+
+.portal-gold-frame {
+  padding: 11px;
+  border: 2px solid #c6a456;
+  background: #5b4381 url("/assets/portal/enrejado-dorado.jpg") repeat;
+  box-shadow: 0 12px 36px rgb(12 8 37 / 40%);
+}
+
+.portal-inner {
+  min-width: 0;
+  padding: 1rem clamp(0.8rem, 3vw, 2rem) 3rem;
+  border: 3px double #d4b86f;
+  background: #281b5d url("/assets/portal/violeta-mosaico.jpg") repeat;
+  text-align: center;
+}
+
+.portal-top-banner {
+  width: min(100%, 868px);
+  margin: 0 auto 1.4rem;
+  object-fit: contain;
+}
+
+.portal-masthead {
+  display: grid;
+  grid-template-columns: 78px minmax(0, 1fr) 78px;
+  align-items: center;
+  gap: clamp(1rem, 4vw, 3.5rem);
+  width: min(100%, 690px);
+  margin: 0 auto;
+}
+
+.portal-candelabrum {
+  width: 78px;
+  height: auto;
+}
+
+.portal-title {
+  display: grid;
+  justify-items: center;
+  gap: 0.15rem;
+  margin: 0;
+  line-height: 1;
+}
+
+.portal-title img {
+  width: min(100%, 385px);
+  height: auto;
+}
+
+.portal-invocation {
+  max-width: 44rem;
+  margin: 0 auto;
+}
+
+.portal-lotus {
+  width: min(65vw, 272px);
+  margin: 0 auto 0.6rem;
+}
+
+.portal-invocation h2 {
+  margin: 0 0 1.7rem;
+}
+
+.portal-invocation h2 img {
+  width: min(100%, 394px);
+  margin: auto;
+}
+
+.portal-invocation blockquote {
+  margin: 0;
+  color: #f6e6ba;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1rem, 1.6vw, 1.25rem);
+  font-style: italic;
+  font-weight: 600;
+  line-height: 1.55;
+}
+
+.portal-invocation blockquote p {
+  margin: 0 0 1.4rem;
+}
+
+.portal-divider {
+  width: min(100%, 398px);
+  margin: 1.75rem auto;
+}
+
+.portal-prayer-call {
+  display: inline-block;
+  padding: 0.6rem 1.4rem;
+  border: 1px solid #d7ba70;
+  color: #f8e8bd;
+  background: #342262;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.portal-prayer-call:hover,
+.portal-directory a:hover {
+  color: #fff;
+  background: #614382;
+}
+
+.portal-directory {
+  width: min(100%, 42rem);
+  margin: 3rem auto 0;
+  padding: 2rem clamp(1rem, 4vw, 2.5rem);
+  border: 2px solid #c8aa60;
+  background: #24184e url("/assets/portal/fondo-original.jpg") repeat;
+}
+
+.portal-directory h2 {
+  color: #f4d788;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+.portal-directory > p {
+  color: #ede1c3;
+  font-size: 0.9rem;
+}
+
+.portal-directory ul {
+  margin: 1.7rem auto;
+  padding: 0;
+  list-style: none;
+}
+
+.portal-directory li {
+  border-bottom: 1px solid rgb(216 184 110 / 32%);
+}
+
+.portal-directory a {
+  display: block;
+  padding: 0.65rem;
+  color: #f8e8bd;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.15rem;
+  text-decoration: none;
+}
+
+.portal-directory .portal-link-note {
+  margin: 1rem 0 0;
+  font-size: 0.78rem;
+}
+
+@media (max-width: 600px) {
+  .portal-page {
+    width: 100%;
+    margin: 0 auto;
+  }
+  .portal-gold-frame {
+    padding: 5px;
+  }
+  .portal-inner {
+    padding: 0.75rem 0.65rem 2rem;
+  }
+  .portal-masthead {
+    grid-template-columns: 35px minmax(0, 1fr) 35px;
+    gap: 0.3rem;
+  }
+  .portal-candelabrum {
+    width: 35px;
+  }
+  .portal-title {
+    gap: 0.5rem;
+  }
+  .portal-invocation blockquote {
+    font-size: 1rem;
+  }
+  .portal-directory {
+    padding: 1.2rem 0.65rem;
+  }
+}

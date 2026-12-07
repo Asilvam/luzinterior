@@ -1,0 +1,25 @@
+---
+import SiteLayout from "../layouts/SiteLayout.astro";
+import "../styles/welcome.css";
+---
+
+<SiteLayout
+  title="Luz Interior · Bienvenidos"
+  description="Entrada a Luz Interior de Amon Ra."
+  theme="entrance"
+  current="/"
+>
+  <main id="contenido" class="entrance-page">
+    <div class="entrance-frame">
+      <h1 class="sr-only">Luz Interior de Amon Ra</h1>
+      <img
+        src="/assets/entrada/bienvenidos.jpg"
+        alt="Bienvenidos a Luz Interior de Amon Ra"
+        width="581"
+        height="438"
+        fetchpriority="high"
+      />
+      <a href="/bienvenida/">Entrar a Luz Interior</a>
+    </div>
+  </main>
+</SiteLayout>

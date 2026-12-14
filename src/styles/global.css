@@ -790,3 +790,30 @@ a .topic-index {
     grid-template-columns: 1fr;
   }
 }
+
+.original-page-tools {
+  display: flex;
+  justify-content: flex-end;
+}
+.original-page-eye {
+  display: inline-grid;
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  color: inherit;
+  border-radius: 50%;
+}
+.original-page-eye:hover {
+  background: rgb(128 128 128 / 18%);
+}
+.pilot-audio:has(.original-page-eye) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+}
+.pilot-audio:has(.original-page-eye) audio {
+  min-width: 0;
+  margin-inline: 0;
+}

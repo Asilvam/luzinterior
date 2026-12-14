@@ -118,7 +118,7 @@
 }
 
 .portal-directory {
-  width: min(100%, 42rem);
+  width: min(100%, 58rem);
   margin: 3rem auto 0;
   padding: 2rem clamp(1rem, 4vw, 2.5rem);
   border: 2px solid #c8aa60;
@@ -136,6 +136,9 @@
 }
 
 .portal-directory ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  column-gap: 0.85rem;
   margin: 1.7rem auto;
   padding: 0;
   list-style: none;
@@ -152,11 +155,6 @@
   font-family: Georgia, "Times New Roman", serif;
   font-size: 1.15rem;
   text-decoration: none;
-}
-
-.portal-directory .portal-link-note {
-  margin: 1rem 0 0;
-  font-size: 0.78rem;
 }
 
 @media (max-width: 600px) {
@@ -185,5 +183,78 @@
   }
   .portal-directory {
     padding: 1.2rem 0.65rem;
+  }
+}
+
+.portal-audio {
+  margin-block: 0.75rem 1rem;
+}
+.portal-audio audio {
+  width: min(100%, 18rem);
+}
+
+.portal-historical-footer {
+  margin-block-start: clamp(2rem, 5vw, 4rem);
+  color: #e8e0c6;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 700;
+}
+.portal-historical-footer a {
+  color: inherit;
+}
+.portal-contact {
+  position: relative;
+}
+.portal-contact h2 {
+  margin: 0 0 1rem;
+  font-size: 1.0625rem;
+}
+.portal-contact img,
+.portal-designer-credit img {
+  display: block;
+  margin-inline: auto;
+}
+.portal-contact address {
+  margin-top: 0.8rem;
+  overflow-wrap: anywhere;
+}
+.portal-contact-flower {
+  position: absolute;
+  inset-block-start: 0.75rem;
+  inset-inline-end: 10%;
+  width: 30px;
+  height: auto;
+}
+.portal-credits {
+  margin-block-start: clamp(2.75rem, 8vw, 6.5rem);
+  border: 3px double #e8e0c6;
+  padding: 0.3rem clamp(0.5rem, 2vw, 1rem);
+  font-size: 0.875rem;
+  line-height: 1.22;
+}
+.portal-credits p {
+  margin: 0;
+}
+.portal-credits p + p {
+  margin-block-start: 0.85rem;
+}
+.portal-designer-credit {
+  display: inline-grid;
+  justify-items: center;
+  gap: 0.65rem;
+  margin-block-start: clamp(1.5rem, 4vw, 2.65rem);
+  font-size: 0.75rem;
+}
+.portal-designer-credit img {
+  border: 1px solid #e8e0c6;
+}
+@media (max-width: 420px) {
+  .portal-contact-flower {
+    inset-inline-end: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .portal-contact-flower {
+    display: none;
   }
 }

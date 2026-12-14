@@ -2,6 +2,8 @@
 import "../styles/global.css";
 
 const { title, description, theme = "night", current } = Astro.props;
+const previewOrigin = Astro.site ?? new URL("https://poc.luzinterior.org/");
+const shareImage = new URL("/assets/entrada/bienvenidos.jpg", previewOrigin);
 
 const navigation = [
   { label: "Inicio", href: "/" },
@@ -19,6 +21,21 @@ const navigation = [
     <meta name="description" content={description} />
     <meta name="robots" content="noindex, nofollow" />
     <meta name="theme-color" content="#281d5d" />
+    <link
+      rel="icon"
+      type="image/png"
+      href="/assets/entrada/icono-luz-interior.png"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Luz Interior" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={shareImage.href} />
+    <meta
+      property="og:image:alt"
+      content="Arte original de bienvenida de Luz Interior"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
     <title>{title}</title>
   </head>
   <body class:list={["site", `theme-${theme}`]}>

@@ -1,4 +1,5 @@
 ---
+import OriginalPageEye from "../components/OriginalPageEye.astro";
 import SiteLayout from "../layouts/SiteLayout.astro";
 import "../styles/restoration-pilot.css";
 const lines = [
@@ -55,7 +56,10 @@ const lines = [
       <div class="pilot-frame-middle">
         <div class="pilot-frame-inner">
           <article>
-            <a href="/luz-interior/">Volver al Portal</a>
+            <div class="original-page-tools">
+              <OriginalPageEye />
+            </div>
+            <a href="/tarea-personal/">Volver a Tarea Personal</a>
             <h1>Interpretación del saludo Namasté</h1>
 
             <h2>Namasté o Namaskar</h2>

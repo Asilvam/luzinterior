@@ -1,4 +1,5 @@
 ---
+import OriginalPageEye from "../components/OriginalPageEye.astro";
 import SiteLayout from "../layouts/SiteLayout.astro";
 import links from "../content/portal-links.json";
 import "../styles/portal.css";
@@ -76,6 +77,15 @@ const invocation = [
             alt=""
           />
         </header>
+        <div class="pilot-audio portal-audio">
+          <audio
+            controls
+            preload="none"
+            aria-label="Música del Portal"
+            src="/assets/portal/miserere.wav"
+          ></audio>
+          <OriginalPageEye />
+        </div>
 
         <section class="portal-invocation" aria-labelledby="invocation-title">
           <img
@@ -126,22 +136,75 @@ const invocation = [
             {links.map((link) => (
               <li>
                 <a href={link.href}>{link.label}</a>
-                {link.href ===
-                  "https://www.luzinterior.org/index_tarea.html" && (
-                  <p>
-                    <a href="/tarea_saludo/">
-                      Leer Interpretación del saludo Namasté
-                    </a>
-                  </p>
-                )}
               </li>
             ))}
           </ul>
-          <p class="portal-link-note">
-            Los temas que aún no forman parte de esta muestra abren su página en
-            el sitio original.
-          </p>
         </nav>
+
+        <footer class="portal-historical-footer">
+          <section
+            class="portal-contact"
+            aria-labelledby="portal-contact-title"
+          >
+            <h2 id="portal-contact-title">Escríbenos</h2>
+            <a href="mailto:info@amonra.cl?subject=Desde%20Luz%20Interior">
+              <img
+                src="/assets/portal/contacto-original.gif"
+                width="66"
+                height="50"
+                alt="Escribir a info@amonra.cl"
+                loading="lazy"
+              />
+            </a>
+            <address>
+              <a href="mailto:luzinterior@luzinterior.org?subject=Desde%20Luz%20Interior">
+                luzinterior@luzinterior.org
+              </a>
+            </address>
+            <img
+              class="portal-contact-flower"
+              src="/assets/portal/flor-original.gif"
+              alt=""
+              loading="lazy"
+            />
+          </section>
+
+          <section
+            class="portal-credits"
+            aria-label="Créditos del sitio original"
+          >
+            <p>
+              Esta Web fue realizada por Cris Carbone ® el 7 de Marzo de 2006.
+              <br />
+              Todos los derechos de Autor Amonra Chile ~ Cris Carbone
+              registrados.
+              <br />
+              Visualización óptima Internet Explorer 800 por 600 y 1024 por 768
+              píxeles en adelante.
+            </p>
+            <p>
+              Si bien la mayoría de las imágenes son de nuestra autoría, de no
+              ser así tienen el crédito del autor correspondiente, y algunas se
+              tomaron de la red por lo cual de tener copyright rogamos avisar al
+              webmaster, y será inmediatamente reemplazada o se le dará el
+              crédito al autor.
+            </p>
+          </section>
+
+          <a
+            class="portal-designer-credit"
+            href="http://www.criscarbone.com.ar/"
+          >
+            <img
+              src="/assets/portal/credito-cris-carbone.gif"
+              alt="Cris Carbone Graphics Designs"
+              width="178"
+              height="145"
+              loading="lazy"
+            />
+            <span>www.criscarbone.com.ar</span>
+          </a>
+        </footer>
       </div>
     </div>
   </main>

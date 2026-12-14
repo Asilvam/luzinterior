@@ -1,4 +1,5 @@
 ---
+import OriginalPageEye from "../../components/OriginalPageEye.astro";
 import SiteLayout from "../../layouts/SiteLayout.astro";
 import prayers from "../../content/restored-prayers.json";
 import "../../styles/restoration-pilot.css";
@@ -62,17 +63,23 @@ content = content.replace(/^(?:\s|<br>)+|(?:\s|<br>)+$/g, "");
             ) : (
               <h1 class="prayer-reading-title">{prayer.title}</h1>
             )}
-            <div class="pilot-prayer-text" set:html={content} />
+            {!prayer.audio && (
+              <div class="original-page-tools">
+                <OriginalPageEye />
+              </div>
+            )}
             {prayer.audio && (
-              <footer class="pilot-audio">
+              <div class="pilot-audio">
                 <audio
                   src={prayer.audio}
                   controls
                   preload="none"
                   aria-label="Música de acompañamiento"
                 ></audio>
-              </footer>
+                <OriginalPageEye />
+              </div>
             )}
+            <div class="pilot-prayer-text" set:html={content} />
           </article>
         </div>
       </div>

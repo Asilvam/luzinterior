@@ -128,3 +128,11 @@ El usuario aprobó preparar el entorno e instalar Astro, TypeScript, ESLint y Pr
 ## Estado vigente de las POC — 2026-12-05
 
 La prohibición inicial de publicar fue actualizada por autorización explícita del usuario: la restauración conservadora de cuatro páginas se publicó en `poc.luzinterior.org`, en una raíz separada del sitio principal. Posteriormente se exploró una variante moderna local; el usuario la descartó por completo el 2026-12-05 y aclaró que al cliente le gustó la POC original de restauración conservadora. Se retiraron las rutas y recursos exclusivos de la variante moderna. Continuar únicamente por la línea tradicional de restauración, preservando la identidad original y corrigiendo sus defectos técnicos y visuales según las aprobaciones específicas. El repositorio continúa sin remoto ni commits solicitados.
+
+## Ubicación de la música en las restauraciones
+
+Colocar el reproductor centrado en la cabecera de cada página con audio, después del título o la imagen de cabecera y antes del contenido de lectura. Usar controles manuales y mantener una etiqueta accesible.
+
+## Avisos en páginas restauradas
+
+Evitar avisos visibles sobre el estado de la migración o sobre qué enlaces todavía abren el sitio original. Registrar los pendientes de migración en la documentación del proyecto.

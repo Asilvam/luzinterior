@@ -1,4 +1,5 @@
 ---
+import OriginalPageEye from "../components/OriginalPageEye.astro";
 import SiteLayout from "../layouts/SiteLayout.astro";
 import content from "../content/bienvenida.json";
 import "../styles/welcome.css";
@@ -24,6 +25,18 @@ import "../styles/welcome.css";
       </header>
 
       <article class="welcome-article">
+        <div class="pilot-audio welcome-audio">
+          <audio
+            aria-label="Música de bienvenida"
+            id="welcome-music"
+            controls
+            preload="none"
+          >
+            <source src="/assets/entrada/la-califfa.wav" type="audio/wav" />
+            Tu navegador no admite la reproducción de audio.
+          </audio>
+          <OriginalPageEye />
+        </div>
         <section aria-labelledby="proposito-title">
           <h2 id="proposito-title">Nuestro propósito</h2>
           {content.proposito.map((paragraph) => (
@@ -73,13 +86,6 @@ import "../styles/welcome.css";
               loading="lazy"
             />
           </a>
-          <div class="welcome-audio">
-            <label for="welcome-music">Música de bienvenida</label>
-            <audio id="welcome-music" controls preload="none">
-              <source src="/assets/entrada/la-califfa.wav" type="audio/wav" />
-              Tu navegador no admite la reproducción de audio.
-            </audio>
-          </div>
         </footer>
       </article>
     </div>

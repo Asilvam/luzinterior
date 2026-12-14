@@ -11,9 +11,6 @@ import "../styles/welcome.css";
   current="/"
 >
   <main id="contenido" class="entrance-page">
-    <div class="original-page-tools">
-      <OriginalPageEye />
-    </div>
     <div class="entrance-frame">
       <h1 class="sr-only">Luz Interior de Amon Ra</h1>
       <img
@@ -23,6 +20,15 @@ import "../styles/welcome.css";
         height="438"
         fetchpriority="high"
       />
+      <div class="pilot-audio restored-page-audio">
+        <audio
+          controls
+          preload="none"
+          aria-label="Música de acompañamiento"
+          src="/assets/entrada/enyamusic_dulcenoviembre.wav"
+        ></audio>
+        <OriginalPageEye />
+      </div>
       <a href="/bienvenida/">Entrar a Luz Interior</a>
     </div>
   </main>

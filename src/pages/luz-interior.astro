@@ -128,10 +128,6 @@ const invocation = [
         </section>
 
         <nav class="portal-directory" aria-label="Temas de Luz Interior">
-          <h2>Explora Luz Interior</h2>
-          <p>
-            El directorio conserva el orden y los temas del portal original.
-          </p>
           <ul>
             {links.map((link) => (
               <li>
@@ -147,26 +143,22 @@ const invocation = [
             aria-labelledby="portal-contact-title"
           >
             <h2 id="portal-contact-title">Escríbenos</h2>
-            <a href="mailto:info@amonra.cl?subject=Desde%20Luz%20Interior">
+            <button
+              type="button"
+              class="portal-copy-email"
+              aria-label="Copiar correo"
+              title="Copiar correo"
+            >
               <img
                 src="/assets/portal/contacto-original.gif"
                 width="66"
                 height="50"
-                alt="Escribir a info@amonra.cl"
+                alt=""
                 loading="lazy"
               />
-            </a>
-            <address>
-              <a href="mailto:luzinterior@luzinterior.org?subject=Desde%20Luz%20Interior">
-                luzinterior@luzinterior.org
-              </a>
-            </address>
-            <img
-              class="portal-contact-flower"
-              src="/assets/portal/flor-original.gif"
-              alt=""
-              loading="lazy"
-            />
+            </button>
+            <address id="portal-email">luzinterior@luzinterior.org</address>
+            <span class="portal-copy-status" role="status"></span>
           </section>
 
           <section
@@ -209,3 +201,35 @@ const invocation = [
     </div>
   </main>
 </SiteLayout>
+
+<script>
+  const button = document.querySelector(".portal-copy-email");
+  const address = document.getElementById("portal-email");
+  const status = document.querySelector(".portal-copy-status");
+  let feedbackTimer = 0;
+
+  button?.addEventListener("click", async () => {
+    if (!address || !status) return;
+    const email = address.textContent?.trim();
+    if (!email) return;
+
+    try {
+      await navigator.clipboard.writeText(email);
+      status.textContent = "Correo copiado";
+    } catch {
+      const selection = window.getSelection();
+      if (selection) {
+        const range = document.createRange();
+        range.selectNodeContents(address);
+        selection.removeAllRanges();
+        selection.addRange(range);
+      }
+      status.textContent = "Selecciona y copia la dirección";
+    }
+
+    window.clearTimeout(feedbackTimer);
+    feedbackTimer = window.setTimeout(() => {
+      status.textContent = "";
+    }, 2800);
+  });
+</script>

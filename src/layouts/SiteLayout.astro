@@ -1,7 +1,14 @@
 ---
 import "../styles/global.css";
 
-const { title, description, theme = "night", current } = Astro.props;
+const {
+  title,
+  description,
+  theme = "night",
+  chrome = theme,
+  current,
+  wallpaper,
+} = Astro.props;
 const previewOrigin = Astro.site ?? new URL("https://poc.luzinterior.org/");
 const shareImage = new URL("/assets/entrada/bienvenidos.jpg", previewOrigin);
 
@@ -38,7 +45,10 @@ const navigation = [
     <meta name="twitter:card" content="summary_large_image" />
     <title>{title}</title>
   </head>
-  <body class:list={["site", `theme-${theme}`]}>
+  <body
+    class:list={["site", `theme-${theme}`, `chrome-${chrome}`]}
+    style={wallpaper ? { background: wallpaper } : undefined}
+  >
     <a class="skip-link" href="#contenido">
       Saltar al contenido
     </a>
@@ -51,7 +61,6 @@ const navigation = [
             width="352"
             height="49"
           />
-          <span class="brand-subtitle">Red de Luz Interior · Amonra</span>
         </a>
         <nav class="primary-nav" aria-label="Navegación principal">
           {navigation.map((item) => (
@@ -74,7 +83,6 @@ const navigation = [
         height="95"
         loading="lazy"
       />
-      <p>Red de Luz Interior · La diferencia está en ti</p>
     </footer>
   </body>
 </html>

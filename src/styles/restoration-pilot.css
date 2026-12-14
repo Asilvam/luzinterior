@@ -3,8 +3,7 @@
   font-family: Georgia, serif;
 }
 .pilot-prayer {
-  background: #5f9fc5;
-  color: #141826;
+  color: var(--prayer-ink, #141826);
 }
 .pilot-night {
   background: #39327d url("/assets/piloto/fondo.jpg");
@@ -16,8 +15,14 @@
   border: 3px double #ae995f;
   line-height: 1.7;
 }
+.pilot-prayer .pilot-frame {
+  width: 100%;
+}
 .pilot-prayer article {
-  background: #d4e7ef;
+  background: var(
+    --prayer-panel,
+    #79b6d2 url("/assets/oraciones/fondo-lectura.jpg") repeat
+  );
 }
 .pilot-night article {
   background: #262153;
@@ -130,4 +135,25 @@
 }
 .prayer-reading .pilot-prayer-text img {
   margin-block: 0.75rem;
+}
+
+.pilot-reading .restored-art-row {
+  display: grid;
+  align-items: center;
+  inline-size: min(100%, var(--art-width, 42rem));
+  margin: 1rem auto;
+}
+.restored-art-row.paired {
+  grid-template-columns: var(--art-columns, minmax(0, 1fr) minmax(0, 1fr));
+}
+.restored-art-row.flanked {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 5fr) minmax(0, 1fr);
+  gap: clamp(0.2rem, 2vw, 1rem);
+}
+.pilot-reading .restored-art-row img {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+  max-block-size: none;
+  margin: 0;
 }

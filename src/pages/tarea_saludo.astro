@@ -56,12 +56,17 @@ const lines = [
       <div class="pilot-frame-middle">
         <div class="pilot-frame-inner">
           <article>
-            <div class="original-page-tools">
+            <h1 class="sr-only">Interpretación del saludo Namasté</h1>
+
+            <div class="pilot-audio restored-page-audio">
+              <audio
+                controls
+                preload="none"
+                aria-label="Música de acompañamiento"
+                src="/assets/tarea/celtic_bagpipes_hymntothe_sea.wav"
+              ></audio>
               <OriginalPageEye />
             </div>
-            <a href="/tarea-personal/">Volver a Tarea Personal</a>
-            <h1>Interpretación del saludo Namasté</h1>
-
             <h2>Namasté o Namaskar</h2>
             {lines.map((line) => (
               <p>{line}</p>

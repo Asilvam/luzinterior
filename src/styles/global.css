@@ -68,6 +68,7 @@ a:focus-visible {
 }
 
 .site {
+  --site-content-width: min(100% - 2rem, 1180px);
   min-height: 100vh;
   overflow-x: clip;
 }
@@ -103,16 +104,63 @@ a:focus-visible {
   background-size: 210px 194px;
 }
 
+.site {
+  --chrome-bg: #281b5d url("/assets/portal/violeta-mosaico.jpg") repeat;
+  --chrome-text: #f5ebcf;
+  --chrome-edge: #c6a456;
+  --chrome-active-bg: #f0d88c;
+  --chrome-active-text: #211641;
+}
+.chrome-entrance,
+.chrome-welcome {
+  --chrome-bg: #0b2b1d url("/assets/entrada/fondo-verde.jpg") repeat;
+  --chrome-edge: #d0a64f;
+  --chrome-active-text: #163b27;
+}
+.chrome-prayer {
+  --chrome-bg:
+    linear-gradient(rgb(15 46 70 / 88%), rgb(15 46 70 / 88%)),
+    #1d4562 url("/assets/oraciones/fondo-lectura.jpg") repeat;
+  --chrome-edge: #86b6ce;
+  --chrome-active-bg: #cde7f4;
+  --chrome-active-text: #17364e;
+}
+.chrome-tarea {
+  --chrome-bg:
+    linear-gradient(rgb(58 38 13 / 88%), rgb(58 38 13 / 88%)),
+    #62451a url("/assets/tarea/cv-eveningstudy-toptile.jpg") repeat;
+  --chrome-edge: #c5a152;
+  --chrome-active-bg: #f2dfa6;
+  --chrome-active-text: #392c16;
+}
+.chrome-christianity {
+  --chrome-bg: #17383e;
+  --chrome-text: #c6e0e8;
+  --chrome-edge: #6a919a;
+  --chrome-active-bg: #c6e0e8;
+  --chrome-active-text: #17383e;
+}
+.site-header,
+.site-footer {
+  color: var(--chrome-text);
+  background: var(--chrome-bg);
+}
 .site-header {
   position: relative;
   z-index: 1;
-  border-bottom: 1px solid rgb(213 180 94 / 55%);
-  background: rgb(25 20 63 / 96%);
+  border-bottom: 1px solid var(--chrome-edge);
+}
+
+.site > main {
+  box-sizing: border-box;
+  max-inline-size: var(--site-content-width);
+  margin-inline: auto;
+  overflow-wrap: anywhere;
 }
 
 .header-inner {
   display: flex;
-  width: min(100% - 2rem, 1180px);
+  width: var(--site-content-width);
   min-height: 5.5rem;
   align-items: center;
   justify-content: space-between;
@@ -135,14 +183,6 @@ a:focus-visible {
   object-position: left center;
 }
 
-.brand-subtitle {
-  color: var(--gold-light);
-  font-size: 0.68rem;
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-}
-
 .primary-nav {
   display: flex;
   flex-wrap: wrap;
@@ -153,16 +193,17 @@ a:focus-visible {
 .primary-nav a {
   padding: 0.55rem 0.8rem;
   border-radius: 2rem;
-  color: #f5ebcf;
+  color: var(--chrome-text);
   font-size: 0.9rem;
   font-weight: 600;
   text-decoration: none;
 }
 
 .primary-nav a:hover,
+.primary-nav a:focus-visible,
 .primary-nav a[aria-current="page"] {
-  color: var(--violet-deep);
-  background: var(--gold-light);
+  color: var(--chrome-active-text);
+  background: var(--chrome-active-bg);
 }
 
 .page-content {
@@ -608,9 +649,7 @@ a .topic-index {
   justify-items: center;
   gap: 0.4rem;
   padding: 1.5rem 1rem 1.2rem;
-  border-top: 1px solid rgb(213 180 94 / 45%);
-  color: #f0e2bf;
-  background: rgb(25 20 63 / 90%);
+  border-top: 1px solid var(--chrome-edge);
   font-size: 0.78rem;
   text-align: center;
 }
@@ -621,10 +660,6 @@ a .topic-index {
 
 .site-footer p {
   margin: 0;
-}
-
-.theme-prayer .site-footer {
-  color: var(--paper);
 }
 
 @media (max-width: 900px) {
@@ -643,8 +678,11 @@ a .topic-index {
 }
 
 @media (max-width: 700px) {
+  .site {
+    --site-content-width: min(100% - 1.25rem, 1180px);
+  }
+
   .header-inner {
-    width: min(100% - 1.25rem, 1180px);
     align-items: flex-start;
     flex-direction: column;
     gap: 0.75rem;
@@ -816,4 +854,23 @@ a .topic-index {
 .pilot-audio:has(.original-page-eye) audio {
   min-width: 0;
   margin-inline: 0;
+}
+
+.restored-page-audio {
+  margin-block: 0.75rem 1.5rem;
+}
+.restored-page-audio audio {
+  width: min(100%, 18rem);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }

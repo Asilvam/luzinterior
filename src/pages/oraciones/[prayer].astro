@@ -1,5 +1,7 @@
 ---
+import PrayerNavigation from "../../components/PrayerNavigation.astro";
 import OriginalPageEye from "../../components/OriginalPageEye.astro";
+import { prayerAppearance } from "../../content/prayer-appearance";
 import SiteLayout from "../../layouts/SiteLayout.astro";
 import prayers from "../../content/restored-prayers.json";
 import "../../styles/restoration-pilot.css";
@@ -21,21 +23,19 @@ let content = prayer.content.replace(
     '<span class="prayer-paragraph-gap" aria-hidden="true"></span>',
 );
 content = content.replace(/^(?:\s|<br>)+|(?:\s|<br>)+$/g, "");
+const appearance = prayerAppearance(Astro.url.pathname);
 ---
 
 <SiteLayout
   title={prayer.title + " · Luz Interior"}
   description={prayer.title + ", Índice de Oraciones de Luz Interior."}
   theme="prayer"
+  wallpaper={appearance.wallpaper}
 >
   <main
     id="contenido"
     class="pilot-reading pilot-prayer"
-    style={
-      prayer.background
-        ? { backgroundImage: `url('${prayer.background}')` }
-        : undefined
-    }
+    style={appearance.frame}
   >
     <div class="pilot-frame">
       <div class="pilot-frame-middle">
@@ -46,15 +46,39 @@ content = content.replace(/^(?:\s|<br>)+|(?:\s|<br>)+$/g, "");
               { "prayer-reading-collection": isCollection },
             ]}
           >
-            <a class="prayer-reading-back" href="/oraciones/">
-              Volver al índice de Oraciones
-            </a>
-            {prayer.image && (
-              <img
-                class="prayer-reading-cover"
-                src={prayer.image}
-                alt={`Ilustración original de ${prayer.title}`}
-              />
+            {prayer.coverPair ? (
+              <div
+                class="restored-art-row paired"
+                style={{
+                  "--art-width":
+                    prayer.coverPair.reduce(
+                      (total, part) => total + part.width,
+                      0,
+                    ) + "px",
+                  "--art-columns": prayer.coverPair
+                    .map((part) => part.width + "fr")
+                    .join(" "),
+                }}
+              >
+                {prayer.coverPair.map((part, index) => (
+                  <img
+                    src={part.src}
+                    alt={
+                      index === 0
+                        ? `Ilustración original de ${prayer.title}`
+                        : ""
+                    }
+                  />
+                ))}
+              </div>
+            ) : (
+              prayer.image && (
+                <img
+                  class="prayer-reading-cover"
+                  src={prayer.image}
+                  alt={`Ilustración original de ${prayer.title}`}
+                />
+              )
             )}
             {prayer.banner ? (
               <h1 class="prayer-reading-title">
@@ -80,6 +104,7 @@ content = content.replace(/^(?:\s|<br>)+|(?:\s|<br>)+$/g, "");
               </div>
             )}
             <div class="pilot-prayer-text" set:html={content} />
+            <PrayerNavigation />
           </article>
         </div>
       </div>

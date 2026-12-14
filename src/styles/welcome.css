@@ -10,23 +10,6 @@
   background: var(--welcome-green) url("/assets/entrada/fondo-verde.jpg") repeat;
 }
 
-.theme-welcome .site-header {
-  background: #0b2b1d url("/assets/entrada/fondo-verde.jpg") repeat;
-  border-top: 10px solid var(--welcome-gold);
-  border-bottom: 3px solid #8b6427;
-}
-
-.theme-welcome .brand-subtitle,
-.theme-welcome .primary-nav a {
-  color: #f8e7b4;
-}
-
-.theme-welcome .primary-nav a:hover,
-.theme-welcome .primary-nav a[aria-current="page"] {
-  color: #1f321e;
-  background: #e7c46a;
-}
-
 .welcome-page {
   width: min(100% - 1.5rem, 1180px);
   margin: 2rem auto 3rem;
@@ -67,18 +50,6 @@
   height: auto;
   border: 1px solid #593b1b;
   box-shadow: 0 8px 24px rgb(32 19 6 / 30%);
-}
-
-.sr-only {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border: 0;
 }
 
 .welcome-article {
@@ -174,10 +145,6 @@
   width: 100%;
 }
 
-.theme-welcome .site-footer {
-  background: #0b2b1d url("/assets/entrada/fondo-verde.jpg") repeat;
-}
-
 @media (max-width: 700px) {
   .welcome-page {
     width: 100%;
@@ -247,11 +214,6 @@
 .theme-entrance {
   color: #f7e7b8;
   background: #103b28 url("/assets/entrada/fondo-verde.jpg") repeat;
-}
-
-.theme-entrance .site-header,
-.theme-entrance .site-footer {
-  background: #0b2b1d url("/assets/entrada/fondo-verde.jpg") repeat;
 }
 
 .entrance-page {

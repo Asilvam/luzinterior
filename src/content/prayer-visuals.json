@@ -1,0 +1,662 @@
+{
+  "/oraciones/": {
+    "wallpaper": "/assets/oraciones/texturas/imagenes-oraciones/oracionesfondo2.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones_salmo91/": {
+    "wallpaper": "/assets/oraciones/texturas/portada/bkgtilefondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_bienvenida/": {
+    "wallpaper": "/assets/oraciones/texturas/imagenes-oraciones/bienvenidafondo.jpg",
+    "base": "#5194BA",
+    "ink": "#1B3643",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/imagenes-oraciones/stripcadenabrillante.jpg",
+    "middle": "/assets/oraciones/texturas/imagenes-oraciones/fondodorado.jpg",
+    "inner": "/assets/oraciones/texturas/imagenes-oraciones/fondodorado.jpg"
+  },
+  "/oraciones/oraciones/": {
+    "wallpaper": "/assets/oraciones/texturas/imagenes-oraciones/angelfondo3.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_tecnicas/": {
+    "wallpaper": "/assets/oraciones/texturas/portada/oracionfondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#0D1E26",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/ralladoceleste.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_aprendiendo/": {
+    "wallpaper": "/assets/oraciones/texturas/imagenes-oraciones/fondoroaciones.jpg",
+    "base": "#5194BA",
+    "ink": "#1B3643",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/imagenes-oraciones/stripcadenabrillante.jpg",
+    "middle": "/assets/oraciones/texturas/imagenes-oraciones/fondodorado.jpg",
+    "inner": "/assets/oraciones/texturas/imagenes-oraciones/fondodorado.jpg"
+  },
+  "/oraciones/oraciones_comodebehacerse/": {
+    "wallpaper": "/assets/oraciones/texturas/imagenes-oraciones/ninofondo2.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_jesusylaoracion/": {
+    "wallpaper": "/assets/oraciones/texturas/imagenes-oraciones/bkgtilefondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_cadenas/": {
+    "wallpaper": "/assets/oraciones/texturas/imagenes-oraciones/fondocadenas.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_lamano/": {
+    "wallpaper": "/assets/oraciones/texturas/imagenes-oraciones/manosfondo3.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_dialogo/": {
+    "wallpaper": "/assets/oraciones/texturas/imagenes-oraciones/bkgtilefondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_eldios/": {
+    "wallpaper": "/assets/oraciones/texturas/imagenes-oraciones/luzfondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/index_padrenuestros/": {
+    "wallpaper": "/assets/oraciones/texturas/portada/bkgtilefondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/index_oracionesninos/": {
+    "wallpaper": "/assets/oraciones/texturas/imagenes-oraciones/ninofondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_familia/": {
+    "wallpaper": "/assets/oraciones/texturas/portada/bkgtilefondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_invocacion_universal/": {
+    "wallpaper": "/assets/oraciones/texturas/portada/bkgtilefondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_allogosolar/": {
+    "wallpaper": "/assets/oraciones/texturas/imagenes-oraciones/logosfondo.jpg",
+    "base": "#4C94BD",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/imagenes-oraciones/fondodorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/oracionstrip.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_consagracion/": {
+    "wallpaper": "/assets/oraciones/texturas/imagenes-oraciones/sacredfondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_invocacion_unificacion/": {
+    "wallpaper": "/assets/oraciones/texturas/portada/bkgtilefondo.jpg",
+    "base": "#4C94BD",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/imagenes-oraciones/fondodorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/oracionstrip.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_discipulos/": {
+    "wallpaper": "/assets/oraciones/texturas/imagenes-oraciones/oracionesfondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_almaestro/": {
+    "wallpaper": "/assets/oraciones/texturas/imagenes-oraciones/fondocatarata.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_sanfrancisco/": {
+    "wallpaper": "/assets/oraciones/texturas/imagenes-oraciones/franciscofondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_isis/": {
+    "wallpaper": "/assets/oraciones/texturas/imagenes-oraciones/isisfondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_gayatri/": {
+    "wallpaper": "/assets/oraciones/texturas/imagenes-oraciones/gayatrifondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_actodeconstriccion/": {
+    "wallpaper": "/assets/oraciones/texturas/imagenes-oraciones/jesusorandofondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_graninvocacion/": {
+    "wallpaper": "/assets/oraciones/texturas/imagenes-oraciones/invocacionfondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_gnostica/": {
+    "wallpaper": "/assets/oraciones/texturas/imagenes-oraciones/gnosticafondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_tibetana/": {
+    "wallpaper": "/assets/oraciones/texturas/imagenes-oraciones/tibetanafondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_plegariasiete/": {
+    "wallpaper": "/assets/oraciones/texturas/imagenes-oraciones/sietedireccionesfondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_elgayatri/": {
+    "wallpaper": "/assets/oraciones/texturas/imagenes-oraciones/gayatrifondo2.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_mantramdelnuevo/": {
+    "wallpaper": "/assets/oraciones/texturas/portada/bkgtilefondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_sufi/": {
+    "wallpaper": "/assets/oraciones/texturas/imagenes-oraciones/fondosufi.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_laspotencias/": {
+    "wallpaper": "/assets/oraciones/texturas/portada/bkgtilefondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_llamavioleta/": {
+    "wallpaper": "/assets/oraciones/texturas/portada/bkgtilefondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_plegarialaweb/": {
+    "wallpaper": "/assets/oraciones/texturas/portada/bkgtilefondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/index_pazoriente/": {
+    "wallpaper": "/assets/oraciones/texturas/imagenes-oraciones/fondopaloma.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_ghandi/": {
+    "wallpaper": "/assets/oraciones/texturas/imagenes-oraciones/gandhifondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_sanacion/": {
+    "wallpaper": "/assets/oraciones/texturas/portada/bkgtilefondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_sabiduria/": {
+    "wallpaper": "/assets/oraciones/texturas/portada/bkgtilefondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_bendecir/": {
+    "wallpaper": "/assets/oraciones/texturas/imagenes-oraciones/angelfondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/index_elementales/": {
+    "wallpaper": "/assets/oraciones/texturas/oraciones_nuevas2/Fairy_Glen_Blue_Tile.jpg",
+    "base": "#627480",
+    "ink": "#AECDE3",
+    "panel": "/assets/oraciones/texturas/oraciones_nuevas2/Fairy_Glen_Blue_Tile.jpg",
+    "panelColor": "#303e49",
+    "outer": "/assets/oraciones/texturas/oraciones_nuevas2/Fairy_Glen_Dark_Strip.jpg",
+    "middle": "/assets/oraciones/texturas/oraciones_nuevas2/Fairy_Glen_Light_Strip.jpg",
+    "inner": "/assets/oraciones/texturas/oraciones_nuevas2/Fairy_Glen_Light_Strip.jpg"
+  },
+  "/oraciones/oraciones_lasmanosdecristo/": {
+    "wallpaper": "/assets/oraciones/texturas/portada/bkgtilefondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_bendiciones/": {
+    "wallpaper": "/assets/oraciones/texturas/portada/bkgtilefondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_misericordia/": {
+    "wallpaper": "/assets/oraciones/texturas/portada/bkgtilefondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_candado/": {
+    "wallpaper": "/assets/oraciones/texturas/portada/bkgtilefondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_celticasanacion/": {
+    "wallpaper": "/assets/oraciones/texturas/imagenes-oraciones/celticafondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_perdon/": {
+    "wallpaper": "/assets/oraciones/texturas/portada/bkgtilefondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_arcangeles/": {
+    "wallpaper": "/assets/oraciones/texturas/portada/bkgtilefondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_estados/": {
+    "wallpaper": "/assets/oraciones/texturas/imagenes-oraciones/fondoescalera.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_reflexion/": {
+    "wallpaper": "/assets/oraciones/texturas/portada/oracionfondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_madreteresa/": {
+    "wallpaper": "/assets/oraciones/texturas/portada/bkgtilefondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_nodigaspadre/": {
+    "wallpaper": "/assets/oraciones/texturas/portada/bkgtilefondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_sietelogos/": {
+    "wallpaper": "/assets/oraciones/texturas/portada/bkgtilefondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_afirmacion/": {
+    "wallpaper": "/assets/oraciones/texturas/portada/bkgtilefondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_desanacion/": {
+    "wallpaper": "/assets/oraciones/texturas/portada/bkgtilefondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_oracionuniversal/": {
+    "wallpaper": "/assets/oraciones/texturas/imagenes-oraciones/manosfondo2.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_onu/": {
+    "wallpaper": "/assets/oraciones/texturas/imagenes-oraciones/onufondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_oracionmundial/": {
+    "wallpaper": "/assets/oraciones/texturas/imagenes-oraciones/manosfondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_solares/": {
+    "wallpaper": "/assets/oraciones/texturas/portada/bkgtilefondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_plegariauniversal/": {
+    "wallpaper": "/assets/oraciones/texturas/portada/bkgtilefondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_soloporhoy/": {
+    "wallpaper": "/assets/oraciones/texturas/portada/bkgtilefondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_pazdelmundo/": {
+    "wallpaper": "/assets/oraciones/texturas/portada/bkgtilefondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_porlatierra/": {
+    "wallpaper": "/assets/oraciones/texturas/portada/bkgtilefondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_masoneria/": {
+    "wallpaper": "/assets/oraciones/texturas/portada/bkgtilefondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  },
+  "/oraciones/oraciones_terremotos2/": {
+    "wallpaper": null,
+    "base": "#091505",
+    "ink": "#D6C684",
+    "panel": null,
+    "panelColor": "#2b2040",
+    "outer": null,
+    "middle": null,
+    "inner": null
+  },
+  "/oraciones/oraciones_oracion_meditacion/": {
+    "wallpaper": "/assets/oraciones/texturas/imagenes-oraciones/invocacionfondo4.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+  }
+}

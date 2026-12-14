@@ -1,4 +1,5 @@
 ---
+import PrayerNavigation from "../components/PrayerNavigation.astro";
 import OriginalPageEye from "../components/OriginalPageEye.astro";
 import SiteLayout from "../layouts/SiteLayout.astro";
 import links from "../content/prayer-links.json";
@@ -12,9 +13,6 @@ import "../styles/prayer.css";
   current="/oraciones/"
 >
   <main id="contenido" class="prayers-page">
-    <div class="original-page-tools">
-      <OriginalPageEye />
-    </div>
     <div class="prayers-frame">
       <div class="prayers-panel">
         <header class="prayers-header">
@@ -27,6 +25,15 @@ import "../styles/prayer.css";
             alt="Portada original de la sección de oraciones de Luz Interior"
             fetchpriority="high"
           />
+          <div class="pilot-audio restored-page-audio">
+            <audio
+              controls
+              preload="none"
+              aria-label="Música de acompañamiento"
+              src="/assets/oraciones/gregorianos_sarahbrightman_moment_of_peace.wav"
+            ></audio>
+            <OriginalPageEye />
+          </div>
           <blockquote>
             <p>
               Cuando vayas a orar, entra en tu aposento y, después de cerrar la
@@ -56,8 +63,7 @@ import "../styles/prayer.css";
           />
         </header>
 
-        <nav class="prayers-directory" aria-labelledby="prayers-index-title">
-          <h2 id="prayers-index-title">Índice de oraciones</h2>
+        <nav class="prayers-directory" aria-label="Índice de oraciones">
           <ul>
             {links.map((link) => (
               <li>
@@ -66,6 +72,7 @@ import "../styles/prayer.css";
             ))}
           </ul>
         </nav>
+        <PrayerNavigation />
       </div>
     </div>
   </main>

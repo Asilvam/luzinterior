@@ -1,0 +1,1439 @@
+{
+  "/oraciones/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    }
+  ],
+  "/oraciones_salmo91/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_reflexion/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_bienvenida/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_tecnicas/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_tecnicas/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_aprendiendo/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_aprendiendo/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_comodebehacerse/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_comodebehacerse/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_jesusylaoracion/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_jesusylaoracion/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_cadenas/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_cadenas/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_lamano/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_lamano/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_dialogo/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_dialogo/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_eldios/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_eldios/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/index_padrenuestros/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/index_padrenuestros/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/index_oracionesninos/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/index_oracionesninos/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_familia/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_familia/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_invocacion_universal/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_invocacion_universal/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_allogosolar/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_allogosolar/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_consagracion/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_consagracion/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_invocacion_unificacion/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_invocacion_unificacion/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_discipulos/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_discipulos/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_almaestro/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_almaestro/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_sanfrancisco/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_sanfrancisco/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_isis/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_isis/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_gayatri/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_gayatri/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_actodeconstriccion/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_actodeconstriccion/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_graninvocacion/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_graninvocacion/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_gnostica/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_gnostica/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_tibetana/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_tibetana/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_plegariasiete/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_plegariasiete/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_elgayatri/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_elgayatri/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_mantramdelnuevo/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_mantramdelnuevo/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_sufi/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_sufi/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_laspotencias/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_laspotencias/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_llamavioleta/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_llamavioleta/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_plegarialaweb/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_plegarialaweb/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/index_pazoriente/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/index_pazoriente/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_ghandi/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_ghandi/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_sanacion/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_sanacion/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_sabiduria/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_sabiduria/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_bendecir/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_bendecir/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/index_elementales/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/index_elementales/": [
+    {
+      "src": null,
+      "label": "Index",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": null,
+      "label": "Menú de Oraciones",
+      "href": "/oraciones/"
+    },
+    {
+      "src": null,
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_lasmanosdecristo/"
+    },
+    {
+      "src": null,
+      "label": "Mail",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_lasmanosdecristo/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_bendiciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_bendiciones/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_misericordia/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_misericordia/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_candado/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_candado/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_celticasanacion/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_celticasanacion/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_perdon/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_perdon/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_arcangeles/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_arcangeles/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_estados/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_estados/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones_salmo91/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_reflexion/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_madreteresa/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_madreteresa/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_nodigaspadre/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_nodigaspadre/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_sietelogos/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_sietelogos/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_afirmacion/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_afirmacion/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_desanacion/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_desanacion/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_oracionuniversal/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_oracionuniversal/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_onu/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_onu/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_oracionmundial/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_oracionmundial/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_solares/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_solares/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_plegariauniversal/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_plegariauniversal/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_soloporhoy/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_soloporhoy/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_pazdelmundo/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_pazdelmundo/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_porlatierra/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_porlatierra/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "/oraciones/oraciones_masoneria/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_masoneria/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ],
+  "/oraciones/oraciones_terremotos2/": [
+    {
+      "src": "/assets/oraciones/navegacion/boton4menu.gif",
+      "label": "Menú",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/boton4volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/piloto/oraciones/boton4siguiente.gif",
+      "label": "Siguiente",
+      "href": null
+    },
+    {
+      "src": "/assets/oraciones/navegacion/boton4correo.gif",
+      "label": "Correo",
+      "href": "mailto:porlavida@sanacionplaneta.org?subject=Desde%20la%20web"
+    }
+  ],
+  "/oraciones/oraciones_oracion_meditacion/": [
+    {
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
+      "href": "/luz-interior/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/menu.gif",
+      "label": "Menú",
+      "href": "/oraciones/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
+      "href": "/oraciones/index_oracionesninos/"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/seguir.gif",
+      "label": "Seguir",
+      "href": "https://www.luzinterior.org/oraciones_paraninos.htm"
+    },
+    {
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
+      "href": "mailto:info@amonra.cl"
+    }
+  ]
+}

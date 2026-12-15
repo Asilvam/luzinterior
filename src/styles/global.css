@@ -172,6 +172,7 @@ a:focus-visible {
 .brand {
   display: grid;
   flex: 0 1 270px;
+  min-inline-size: 0;
   gap: 0.1rem;
   color: var(--paper);
   text-decoration: none;
@@ -185,12 +186,16 @@ a:focus-visible {
 
 .primary-nav {
   display: flex;
+  min-inline-size: 0;
   flex-wrap: wrap;
   justify-content: flex-end;
   gap: 0.25rem;
 }
 
 .primary-nav a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
   padding: 0.55rem 0.8rem;
   border-radius: 2rem;
   color: var(--chrome-text);

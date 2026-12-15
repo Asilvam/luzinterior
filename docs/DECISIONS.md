@@ -9,8 +9,8 @@ Las decisiones se conservan con su evolución; una propuesta no equivale a autor
 | D-003 | Ciclo con aprobación explícita; sin avance automático entre etapas                | Contexto maestro y 01.1, vigente                              |
 | D-004 | Astro estático, TypeScript, CSS nativo; React solo si se justifica                | Actualización 01.1, vigente; instalación pendiente            |
 | D-005 | pnpm; ESLint y Prettier; justificar dependencias adicionales                      | Actualización 01.1, vigente                                   |
-| D-006 | Git local exclusivamente; GitHub y Actions postergados                            | 01.1 actualiza la consideración inicial de GitHub; vigente    |
-| D-007 | Sin despliegue, cloud adicional, CI/CD ni Docker durante la POC                   | Actualización 01.1, vigente                                   |
+| D-006 | Git local exclusivamente; GitHub y Actions postergados                            | 01.1 actualiza la consideración inicial de GitHub; histórica; sustituida por D-041    |
+| D-007 | Sin despliegue, cloud adicional, CI/CD ni Docker durante la POC                   | Actualización 01.1, histórica; sustituida parcialmente por D-041                                   |
 | D-008 | original/ y backups/ fuera del repositorio; Git solo en poc-astro/                | Preparación local aprobada 2026-11-20                         |
 | D-009 | Crear estructura y documentación sin sobrescribir ni instalar herramientas        | Aprobación explícita del usuario 2026-11-20                   |
 | D-010 | No crear un commit inicial, instalar Astro ni iniciar auditoría por implicación   | Límite del alcance de preparación; pendientes de autorización |
@@ -20,7 +20,7 @@ No hay decisiones visuales concretas aprobadas ni diseño de despliegue. Node ac
 ## Evaluación del respaldo — 2026-11-20
 
 - D-011: autorizada la inspección de solo lectura de cPanel y la evaluación/documentación del respaldo; actualiza el límite de análisis de D-010, sin autorizar descarga o implementación.
-- D-012: no descargar public_html completo: contiene cuatro raíces de otros dominios. Selección y exclusiones propuestas en BACKUP-PLAN.md, pendientes de aprobación.
+- D-012: no descargar public_html completo: contiene cuatro raíces de otros dominios. Selección y exclusiones propuestas en history/BACKUP-PLAN.md, pendientes de aprobación.
 - D-013: cPanel es la primera opción propuesta; cualquier archivo temporal debe nacer fuera de todas las raíces web. SSH/SFTP, FTPS y wget permanecen alternativas, sin conexión o ejecución iniciada.
 - D-014: existe luzinter_oracion asociada a cadenadeoracion/; proponer exportación separada. Exclusividad de uso pendiente; exportación no autorizada aún.
 
@@ -46,7 +46,7 @@ No hay decisiones visuales concretas aprobadas ni diseño de despliegue. Node ac
 
 - D-024: el usuario aprobó preservar TAR intactos y preparar copia compatible con macOS con mapa reversible. Actualiza D-017 y D-023 para permitir exclusivamente esta adaptación de nombres.
 - D-025: referencia en original/ con contenido intacto y privado de solo lectura; ocho rutas representadas mediante mapeo de bytes Latin-1 a Unicode y seis variantes con sufijo determinista, sin deduplicar. Mapa completo y metadatos fuera de Git. No reescribir enlaces ni ejecutar código histórico.
-- D-026: extracción e integridad local verificadas; fase local del Prompt 3 completada con los límites de EXTRACTION.md. No certifica inventario remoto exhaustivo ni autoriza auditoría, POC o eliminación del temporal remoto.
+- D-026: extracción e integridad local verificadas; fase local del Prompt 3 completada con los límites de history/EXTRACTION.md. No certifica inventario remoto exhaustivo ni autoriza auditoría, POC o eliminación del temporal remoto.
 
 ## Alcance de POC aprobado — 2026-12-02
 
@@ -86,3 +86,11 @@ El usuario aclaró que al cliente le gustó la POC original de restauración con
 ## D-040 — Descartar la variante moderna (2026-12-05)
 
 El usuario descartó completamente la variante moderna y decidió continuar por la línea tradicional de restauración. Se retiraron de la POC local las rutas `/moderna/`, su plantilla, su hoja de estilos y las tres imágenes usadas exclusivamente allí. Las decisiones D-038 y D-039 se conservan solo como historial; ya no describen el estado vigente. La restauración conservadora publicada en `poc.luzinterior.org` y el respaldo `original/` no se modificaron.
+
+## D-041 — GitHub y publicación POC (2026-12-15)
+
+GitHub main y publicación en raíz independiente autorizados. Workflow FTPS preparado, bloqueado por facturación; manual operativo según propietario. Producción, originales y respaldos protegidos. No Docker ni servicios adicionales sin aprobación.
+
+## D-042 — Documentación
+
+Diez documentos operativos en docs/; antecedentes en history/. Distinguir implementación de validación.

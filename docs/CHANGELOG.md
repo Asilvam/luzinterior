@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## 2026-12-15 — Restauración y documentación
+
+- Ajustes de audio, grids de imágenes, cabecera, Bienvenida, Portal y adornos de Cristianismo.
+- Elementales recupera navegación gráfica, marco, texturas Candado y separador dorado; cuatro oraciones hijas pendientes.
+- Tarea Personal recupera separadores, estrellas y composición dorada de dos columnas.
+- Workflow FTPS configurado, bloqueado por facturación. Publicación manual probada por propietario.
+- Documentación vigente simplificada y antecedentes archivados; QA integral pendiente.
+
 ## 2026-12-14 — Preferencia de música
 
 - La música se activa con una acción del visitante. La preferencia se guarda en el navegador y se aplica al reproductor de cada página. Si se bloquea la reproducción automática, el botón permite iniciarla manualmente. Silenciar detiene la música y conserva el estado al navegar.
@@ -27,8 +35,8 @@
 ## 2026-12-02 — Auditoría estática
 
 - Censo y análisis estático de solo lectura; Joomla contabilizado por separado.
-- Actualizados AUDIT.md, DESIGN-TOKENS.md, CONTENT-INVENTORY.md y UX-IMPROVEMENTS.md; creado SITEMAP.md.
-- CAPTURAS-PENDIENTES.md documenta que el navegador bloqueó file:; no se eludió esa política.
+- Actualizados history/AUDIT.md, DESIGN-TOKENS.md, history/CONTENT-INVENTORY.md y UX-IMPROVEMENTS.md; creado history/SITEMAP.md.
+- history/CAPTURAS-PENDIENTES.md documenta que el navegador bloqueó file:; no se eludió esa política.
 - No se ejecutó código, PHP, Flash, multimedia o SQL. original/ quedó intacto y la POC no se implementó.
 
 ## 2026-12-02 — POC local aprobada

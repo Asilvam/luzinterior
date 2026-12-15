@@ -847,6 +847,7 @@ a .topic-index {
 }
 .pilot-audio:has(.original-page-eye) {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: center;
   gap: 0.25rem;
@@ -866,7 +867,7 @@ a .topic-index {
 
 .pilot-audio:has(.music-preference) audio {
   min-inline-size: 0;
-  max-inline-size: calc(100% - 3.25rem);
+  max-inline-size: 100%;
 }
 
 .music-preference {

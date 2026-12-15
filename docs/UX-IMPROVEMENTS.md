@@ -1,22 +1,7 @@
-# Propuestas UX — Luz Interior
+# UX y validación visual
 
-**Estado:** propuestas para discusión; ninguna implementada ni aprobada como diseño. Falta inspección renderizada.
+Implementado: fondos y marcos tradicionales, navegación gráfica, audio con preferencia iniciada por visitante, imágenes adaptables, foco visible, ajustes de grids y cabeceras. Tarea Personal recupera separadores, estrellas y dos columnas; Elementales usa familia Candado.
 
-| Prioridad | Propuesta                                                     | Evidencia y beneficio                                                                                          | Esfuerzo   |
-| --------- | ------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- | ---------- |
-| 1         | Acceso al contenido sin Flash ni sonido automático.           | index.htm tiene SWF 980×598 y audio automático; 767 páginas muestran autoplay. Mejora control y accesibilidad. | Medio      |
-| 2         | Navegación temática responsive.                               | 685/825 sin viewport; luzinterior.htm tiene 49 tablas y muchos enlaces. Mejora recorrido móvil.                | Medio–alto |
-| 3         | Alt en imágenes informativas; alt vacío solo para decoración. | 16.505/17.286 imágenes sin atributo. Mejora lectura asistiva.                                                  | Medio–alto |
-| 4         | Componentes por familia visual, basados en capturas.          | Colores, fondos y fuentes varían por sección. Da coherencia sin borrar identidad.                              | Medio      |
-| 5         | Corregir rutas tras cotejar equivalencias.                    | 2.149 pares página–ruta sin coincidencia bruta; 14 rutas adaptadas. Evita recursos perdidos.                   | Medio      |
-| 6         | Metadatos y jerarquía semántica por páginas prioritarias.     | 6 sin título, 40 sin descripción, 91 valores de título repetidos.                                              | Bajo–medio |
-| 7         | Multimedia con controles y a demanda.                         | 20 páginas citan Flash y hay cientos de audios.                                                                | Medio      |
-| 8         | Revisar cada formulario como flujo independiente.             | 9 formularios PHP/PayPal fuera de Joomla. Evita perder funciones o enviar datos sin acuerdo.                   | Medio–alto |
+Pendiente: comparar original y POC en 320, 375, 390, 768, 1024, 1440 y 1920 px; revisar proporciones, contraste, márgenes, recortes, teclado, foco y movimiento reducido. Validar enlaces, recursos, audio, build y consola. Completar cuatro oraciones elementales y revisar texturas faltantes de Tetragrammaton y Cadena de Oración por víctimas de terremotos. Registrar ruta, navegador, viewport, fecha y evidencia. No cerrar fase 1 con defectos críticos o altos.
 
-## Revisión visual necesaria
-
-Capturar index.htm, bienvenida.html, luzinterior.htm, index_oraciones.htm, index_tarea.html e index_sanacion.htm en escritorio, notebook, tablet y celular. Evaluar textura, proporciones, recortes, márgenes, jerarquía, contraste real, foco y movimiento. No inferir defectos visuales solo desde el HTML.
-
-## Recomendación
-
-Tras las capturas, acordar una primera POC de bienvenida, portal y una página temática. Mantener Joomla, formularios, pagos y dinámica fuera del primer corte hasta acordar su alcance.
+Comparaciones parciales realizadas; sin certificación integral. [Registro inicial](history/CAPTURAS-PENDIENTES.md).

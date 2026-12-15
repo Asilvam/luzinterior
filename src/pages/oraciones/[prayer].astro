@@ -74,8 +74,9 @@ const appearance = prayerAppearance(Astro.url.pathname);
           >
             {prayer.coverPair ? (
               <div
-                class="restored-art-row paired"
+                class:list={["restored-art-row paired", { "prayer-cover-framed": isElementales }]}
                 style={{
+                  ...(isElementales && { "--cover-outer": 'url("/assets/oraciones/texturas/portada/dorado.jpg")' }),
                   "--art-width":
                     prayer.coverPair.reduce(
                       (total, part) => total + part.width,
@@ -180,17 +181,6 @@ const appearance = prayerAppearance(Astro.url.pathname);
 </SiteLayout>
 
 <style>
-  .prayer-elementales .prayer-reading-frame {
-    background: var(--frame-outer);
-    border-color: #879da9;
-  }
-  .prayer-elementales .prayer-reading-panel {
-    border-image: none;
-    border-color: #879da9;
-    box-shadow: none;
-    background: #263744;
-    color: #e4eef5;
-  }
   .elemental-titles :global(img) {
     margin: 0.5rem auto;
   }
@@ -207,7 +197,6 @@ const appearance = prayerAppearance(Astro.url.pathname);
     max-width: 2rem;
     margin: 0;
   }
-  .prayer-elementales :global(.elemental-link a) { color: #fff1c5; }
   .elemental-credits { margin-block-start: 1.5rem; }
 
   .prayer-welcome .pilot-frame {

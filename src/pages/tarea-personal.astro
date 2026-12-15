@@ -13,10 +13,18 @@ import links from "../content/tarea-links.json";
   <main id="contenido" class="tarea">
     <article>
       <img
+        class="tarea-cover"
         src="/assets/tarea/tarea_imagen.jpg"
         alt="Ilustración original de Tarea Personal"
         width="459"
         height="332"
+      />
+      <img
+        class="tarea-divider"
+        src="/assets/tarea/cv-eveningstudy-bar.jpg"
+        alt=""
+        width="500"
+        height="55"
       />
       <h1>
         <img
@@ -27,6 +35,7 @@ import links from "../content/tarea-links.json";
         />
       </h1>
       <img
+        class="tarea-divider"
         src="/assets/tarea/cv-eveningstudy-bar.jpg"
         alt=""
         width="500"
@@ -45,6 +54,14 @@ import links from "../content/tarea-links.json";
         <ul>
           {links.map(({ href, label }) => (
             <li>
+              <img
+                class="tarea-star"
+                src="/assets/tarea/starani.gif"
+                alt=""
+                width="15"
+                height="15"
+                loading="lazy"
+              />
               <a href={href}>{label}</a>
             </li>
           ))}
@@ -54,53 +71,62 @@ import links from "../content/tarea-links.json";
   </main>
 </SiteLayout>
 <style>
+  :global(.site) > main.tarea {
+    max-inline-size: none;
+    width: 100%;
+  }
   .tarea {
-    padding: clamp(0.75rem, 4vw, 3rem);
-    background: #988033 url("/assets/tarea/cv-eveningstudy-bottomtile.jpg");
+    padding: clamp(0.5rem, 2vw, 1.5rem);
+    background: #988033 url("/assets/tarea/cv-eveningstudy-bottomtile.jpg") repeat;
   }
   article {
     box-sizing: border-box;
-    width: min(100%, 86rem);
-    margin: auto;
-    padding: clamp(0.8rem, 4vw, 2rem);
-    border: clamp(4px, 1vw, 12px) solid #988033;
-    border-image: url("/assets/tarea/cv-eveningstudy-strip.jpg") 24 stretch;
-    background: #988033 url("/assets/tarea/cv-eveningstudy-toptile.jpg");
+    width: 100%;
+    margin-inline: auto;
+    padding: clamp(0.75rem, 2.5vw, 2rem);
+    border: clamp(5px, 0.9vw, 12px) solid transparent;
+    border-image: url("/assets/tarea/cv-eveningstudy-strip.jpg") 24 repeat;
+    background: #988033 url("/assets/tarea/cv-eveningstudy-toptile.jpg") repeat;
     color: #fdf0a6;
-    box-shadow:
-      0 0 0 1px #fbe573,
-      inset 0 0 0 1px #fbe573;
-    font:
-      1.0625rem/1.55 Georgia,
-      serif;
+    font: 1.0625rem/1.5 Georgia, serif;
   }
-  img {
+  article > img,
+  h1 img {
     display: block;
-    max-width: 100%;
-    height: auto;
-    margin: 0.75rem auto;
+    max-inline-size: 100%;
+    block-size: auto;
+    margin-inline: auto;
+  }
+  .tarea-cover {
+    margin-block: 0.5rem clamp(1rem, 2vw, 1.5rem);
   }
   h1 {
     margin: 0;
   }
+  .tarea-divider {
+    width: min(100%, 500px);
+    margin-block: 0.25rem 0.75rem;
+  }
   .pilot-audio {
-    margin-block: 0.75rem 1.25rem;
+    margin-block: 0.25rem 1rem;
   }
   .pilot-audio audio {
     width: min(100%, 18rem);
   }
   nav {
-    border: 3px double #ead38f;
-    padding: clamp(0.75rem, 2vw, 1.5rem);
-    background:
-      linear-gradient(rgb(55 35 8 / 48%), rgb(55 35 8 / 48%)),
-      #988033 url("/assets/tarea/cv-eveningstudy-bottomtile.jpg");
-    color: #fff6d1;
+    width: min(100%, 74rem);
+    margin: 0.75rem auto 0;
+    padding: clamp(0.85rem, 2vw, 1.65rem);
+    border: 7px solid transparent;
+    border-image: url("/assets/tarea/cv-eveningstudy-strip.jpg") 24 repeat;
+    background: #988033 url("/assets/tarea/cv-eveningstudy-toptile.jpg") repeat;
+    box-shadow: inset 0 0 0 1px #fbe573;
+    color: #fff4cb;
   }
   ul {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 0 clamp(1rem, 4vw, 4rem);
+    gap: 0 clamp(1rem, 3vw, 3rem);
     list-style: none;
     margin: 0;
     padding: 0;
@@ -108,32 +134,39 @@ import links from "../content/tarea-links.json";
   li {
     display: grid;
     grid-template-columns: 15px minmax(0, 1fr);
-    gap: 0.75rem;
+    gap: 0.55rem;
     align-items: start;
   }
-  li::before {
-    content: "";
+  .tarea-star {
+    display: block;
     width: 15px;
-    height: 13px;
-    margin-block-start: 0.8rem;
-    background: #988033 url("/assets/tarea/cv-eveningstudy-toptile.jpg");
-    color: inherit;
-    box-shadow:
-      0 0 0 3px #b29449,
-      inset 0 0 0 1px #fbe573;
-    border-image: url("/assets/tarea/cv-eveningstudy-linestrip.jpg") 4 repeat;
-  }
-  a {
-    color: inherit;
-    text-underline-offset: 0.2em;
-    text-decoration-color: currentColor;
+    height: 15px;
+    margin-block-start: 0.57rem;
+    object-fit: contain;
   }
   li a {
     display: block;
-    padding-block: 0.4rem;
+    min-inline-size: 0;
+    padding-block: 0.28rem;
+    color: inherit;
+    text-decoration: none;
     overflow-wrap: anywhere;
   }
+  li a:hover,
+  li a:focus-visible {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
   @media (max-width: 640px) {
+    .tarea {
+      padding: 0.45rem;
+    }
+    article {
+      padding: 0.7rem;
+    }
+    nav {
+      padding: 0.7rem;
+    }
     ul {
       grid-template-columns: 1fr;
     }
@@ -141,12 +174,8 @@ import links from "../content/tarea-links.json";
       min-height: 44px;
       align-content: center;
     }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    li::before {
-      content: "✦";
-      background: none;
-      line-height: 1;
+    .tarea-star {
+      margin-block-start: 0.95rem;
     }
   }
 </style>

@@ -3,6 +3,11 @@ import OriginalPageEye from "../components/OriginalPageEye.astro";
 import SiteLayout from "../layouts/SiteLayout.astro";
 import content from "../content/bienvenida.json";
 import "../styles/welcome.css";
+
+const sun = {
+  animated: "/assets/entrada/sol-bienvenida.gif",
+  still: "/assets/entrada/sol-bienvenida.png",
+};
 ---
 
 <SiteLayout
@@ -13,76 +18,112 @@ import "../styles/welcome.css";
 >
   <main id="contenido" class="welcome-page">
     <div class="welcome-frame">
-      <header class="welcome-hero">
-        <h1 class="sr-only">Bienvenidos a Luz Interior Amonra</h1>
-        <img
-          src="/assets/entrada/bienvenidos.jpg"
-          alt="Luz Interior Amonra · Bienvenidos, con el sol alado y el ojo egipcio"
-          width="581"
-          height="438"
-          fetchpriority="high"
-        />
-      </header>
+      <div class="welcome-panel">
+        <header class="welcome-hero">
+          <h1 class="sr-only">Bienvenidos a Luz Interior Amonra</h1>
+          <img
+            src="/assets/entrada/bienvenidos.jpg"
+            alt="Luz Interior Amonra · Bienvenidos, con el sol alado y el ojo egipcio"
+            width="581"
+            height="438"
+            fetchpriority="high"
+          />
+        </header>
 
-      <article class="welcome-article">
-        <div class="pilot-audio welcome-audio">
-          <audio
-            aria-label="Música de bienvenida"
-            id="welcome-music"
-            controls
-            preload="none"
-          >
-            <source src="/assets/entrada/la-califfa.wav" type="audio/wav" />
-          </audio>
-          <OriginalPageEye />
-        </div>
-        <section>
-          {content.proposito.map((paragraph) => (
-            <p>{paragraph}</p>
-          ))}
-        </section>
+        <article class="welcome-article">
+          <div class="pilot-audio welcome-audio">
+            <audio
+              aria-label="Música de bienvenida"
+              id="welcome-music"
+              controls
+              preload="none"
+            >
+              <source src="/assets/entrada/la-califfa.wav" type="audio/wav" />
+            </audio>
+            <OriginalPageEye />
+          </div>
+          <section>
+            {content.proposito.map((paragraph) => (
+              <p>{paragraph}</p>
+            ))}
+          </section>
 
-        <section>
-          {content.camino.map((paragraph) => (
-            <p>{paragraph}</p>
-          ))}
-          <p class="welcome-invocation">FIAT LUX</p>
-          <figure class="welcome-quote-art">
-            <img
-              src="/assets/entrada/mireino.jpg"
-              alt="Mi reino no es de este mundo; mi Reino es un reino del Espíritu y la Paz"
-              width="472"
-              height="203"
-              loading="lazy"
-            />
-          </figure>
-        </section>
+          <section>
+            {content.camino.map((paragraph) => (
+              <p>{paragraph}</p>
+            ))}
+            <p>
+              <span>“FIAT LUX”</span>
+            </p>
+            <p>
+              <strong>{content.afirmacion}</strong>
+            </p>
 
-        <section>
-          {content.reflexion.map((paragraph) => (
-            <p>{paragraph}</p>
-          ))}
-        </section>
+            <picture class="welcome-sun">
+              <source
+                media="(prefers-reduced-motion: reduce)"
+                srcset={sun.still}
+              />
+              <img
+                src={sun.animated}
+                width="419"
+                height="91"
+                alt=""
+                loading="lazy"
+              />
+            </picture>
+            <figure class="welcome-quote-art">
+              <img
+                src="/assets/entrada/mireino.jpg"
+                alt="Mi reino no es de este mundo; mi Reino es un reino del Espíritu y la Paz"
+                width="472"
+                height="203"
+                loading="lazy"
+              />
+            </figure>
+          </section>
 
-        <section>
-          {content.vida.map((paragraph) => (
-            <p>{paragraph}</p>
-          ))}
-        </section>
+          <section>
+            {content.reflexion.map((paragraph) => (
+              <p>{paragraph}</p>
+            ))}
+          </section>
 
-        <footer class="welcome-conclusion">
-          <p>{content.dedicatoria}</p>
-          <a class="welcome-enter" href="/luz-interior/">
-            <img
-              src="/assets/entrada/entrar-original.jpg"
-              alt="Entrar al portal de Luz Interior"
-              width="188"
-              height="90"
-              loading="lazy"
-            />
-          </a>
-        </footer>
-      </article>
+          <section class="welcome-life">
+            {content.vida.map((paragraph) => (
+              <p>{paragraph}</p>
+            ))}
+          </section>
+
+          <footer class="welcome-conclusion">
+            <picture class="welcome-sun">
+              <source
+                media="(prefers-reduced-motion: reduce)"
+                srcset={sun.still}
+              />
+              <img
+                src={sun.animated}
+                width="419"
+                height="91"
+                alt=""
+                loading="lazy"
+              />
+            </picture>
+            <p>
+              <strong>{content.dedicatoria}</strong>
+            </p>
+            <a class="welcome-enter" href="/luz-interior/">
+              <img
+                src="/assets/entrada/entrar-original.jpg"
+                alt="Entrar al portal de Luz Interior"
+                width="188"
+                height="90"
+                loading="lazy"
+              />
+            </a>
+          </footer>
+        </article>
+      </div>
     </div>
   </main>
 </SiteLayout>

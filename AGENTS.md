@@ -131,7 +131,9 @@ La prohibición inicial de publicar fue actualizada por autorización explícita
 
 ## Ubicación de la música en las restauraciones
 
-Colocar el reproductor centrado en la cabecera de cada página con audio, después del título o la imagen de cabecera y antes del contenido de lectura. Usar controles manuales y mantener una etiqueta accesible.
+Colocar el reproductor centrado en la cabecera de cada página con audio, después del título o la imagen de cabecera y antes del contenido de lectura. Mantener los controles manuales y una etiqueta accesible.
+
+El 14 de diciembre de 2026 el usuario aprobó guardar una preferencia global de música en el navegador. La primera reproducción parte de una acción del visitante. Después se intenta reproducir la pista de cada página cuando el navegador lo permita y se conserva la opción de activar o silenciar.
 
 ## Avisos en páginas restauradas
 

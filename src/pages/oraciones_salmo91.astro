@@ -82,20 +82,24 @@ const appearance = prayerAppearance(Astro.url.pathname);
               ></audio>
               <OriginalPageEye />
             </div>
-            <div class="pilot-verses">
-              {lines.map((line) => (
-                <span>{line}</span>
-              ))}
+            <div class="prayer-reading-frame">
+              <div class="prayer-reading-panel">
+                <div class="pilot-verses">
+                  {lines.map((line) => (
+                    <span>{line}</span>
+                  ))}
+                </div>
+                <p>
+                  FIAT LUX
+                  <br />
+                  FELILUXOR
+                  <br />
+                  FE Y FELICIDAD EN LA LUZ DE ORO
+                  <br />
+                  FUNDACIÓN AMON RA CHILE
+                </p>
+              </div>
             </div>
-            <p>
-              FIAT LUX
-              <br />
-              FELILUXOR
-              <br />
-              FE Y FELICIDAD EN LA LUZ DE ORO
-              <br />
-              FUNDACIÓN AMON RA CHILE
-            </p>
             <PrayerNavigation />
           </article>
         </div>

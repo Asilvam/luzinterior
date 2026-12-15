@@ -856,6 +856,41 @@ a .topic-index {
   margin-inline: 0;
 }
 
+.pilot-audio:has(.music-preference) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem 0.5rem;
+}
+
+.pilot-audio:has(.music-preference) audio {
+  min-inline-size: 0;
+  max-inline-size: calc(100% - 3.25rem);
+}
+
+.music-preference {
+  min-height: 44px;
+  padding-inline: 0.7rem;
+  border: 1px solid currentColor;
+  border-radius: 0.35rem;
+  background: transparent;
+  color: inherit;
+  font:
+    600 0.8rem/1.2 system-ui,
+    sans-serif;
+  cursor: pointer;
+}
+
+.music-preference:hover {
+  background: rgb(128 128 128 / 18%);
+}
+
+.music-preference:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
 .restored-page-audio {
   margin-block: 0.75rem 1.5rem;
 }

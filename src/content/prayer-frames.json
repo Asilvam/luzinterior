@@ -1,0 +1,309 @@
+{
+  "oraciones": {
+    "reading": true
+  },
+  "oraciones_tecnicas": {
+    "reading": true
+  },
+  "oraciones_comodebehacerse": {
+    "reading": true
+  },
+  "oraciones_jesusylaoracion": {
+    "reading": true
+  },
+  "oraciones_cadenas": {
+    "reading": true
+  },
+  "oraciones_lamano": {
+    "reading": true
+  },
+  "oraciones_dialogo": {
+    "cover": [
+      "/assets/oraciones/texturas/portada/dorado.jpg",
+      "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+    ],
+    "coverWidth": 700,
+    "reading": true
+  },
+  "oraciones_eldios": {
+    "cover": [
+      "/assets/oraciones/texturas/portada/dorado.jpg",
+      "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+    ],
+    "coverWidth": 488,
+    "reading": true
+  },
+  "index_padrenuestros": {
+    "reading": true
+  },
+  "index_oracionesninos": {
+    "reading": true
+  },
+  "oraciones_familia": {
+    "reading": true
+  },
+  "oraciones_invocacion_universal": {
+    "reading": true
+  },
+  "oraciones_allogosolar": {
+    "cover": [
+      "/assets/oraciones/texturas/portada/dorado.jpg"
+    ],
+    "coverWidth": 542
+  },
+  "oraciones_consagracion": {
+    "cover": [
+      "/assets/oraciones/texturas/imagenes-oraciones/fondodorado.jpg"
+    ],
+    "coverWidth": 585,
+    "reading": true
+  },
+  "oraciones_invocacion_unificacion": {
+    "cover": [
+      "/assets/oraciones/texturas/portada/dorado.jpg"
+    ],
+    "coverWidth": 400
+  },
+  "oraciones_discipulos": {
+    "reading": true
+  },
+  "oraciones_almaestro": {
+    "reading": true
+  },
+  "oraciones_sanfrancisco": {
+    "reading": true
+  },
+  "oraciones_isis": {
+    "cover": [
+      "/assets/oraciones/texturas/imagenes-oraciones/dorado.jpg"
+    ],
+    "coverWidth": 588,
+    "reading": true
+  },
+  "oraciones_gayatri": {
+    "reading": true
+  },
+  "oraciones_actodeconstriccion": {
+    "cover": [
+      "/assets/oraciones/texturas/portada/oracionstrip.jpg"
+    ],
+    "coverWidth": 313,
+    "reading": true
+  },
+  "oraciones_graninvocacion": {
+    "cover": [
+      "/assets/oraciones/texturas/portada/dorado.jpg"
+    ],
+    "coverWidth": 390,
+    "reading": true
+  },
+  "oraciones_gnostica": {
+    "reading": true
+  },
+  "oraciones_tibetana": {
+    "cover": [
+      "/assets/oraciones/texturas/imagenes-oraciones/stripcadenabrillante.jpg",
+      "/assets/oraciones/texturas/portada/dorado.jpg"
+    ],
+    "coverWidth": 357,
+    "reading": true
+  },
+  "oraciones_plegariasiete": {
+    "cover": [
+      "/assets/oraciones/texturas/imagenes-oraciones/stripcadenabrillante.jpg",
+      "/assets/oraciones/texturas/portada/dorado.jpg"
+    ],
+    "coverWidth": 576,
+    "reading": true
+  },
+  "oraciones_elgayatri": {
+    "reading": true
+  },
+  "oraciones_mantramdelnuevo": {
+    "reading": true
+  },
+  "oraciones_sufi": {
+    "reading": true
+  },
+  "oraciones_laspotencias": {
+    "cover": [
+      "/assets/oraciones/texturas/portada/dorado.jpg"
+    ],
+    "coverWidth": 700,
+    "reading": true
+  },
+  "oraciones_llamavioleta": {
+    "cover": [
+      "/assets/oraciones/texturas/portada/dorado.jpg"
+    ],
+    "coverWidth": 360,
+    "reading": true
+  },
+  "oraciones_plegarialaweb": {
+    "cover": [
+      "/assets/oraciones/texturas/portada/dorado.jpg"
+    ],
+    "coverWidth": 300,
+    "reading": true
+  },
+  "index_pazoriente": {
+    "cover": [
+      "/assets/oraciones/texturas/portada/dorado.jpg"
+    ],
+    "coverWidth": 500,
+    "reading": true
+  },
+  "oraciones_ghandi": {
+    "cover": [
+      "/assets/oraciones/texturas/portada/dorado.jpg"
+    ],
+    "coverWidth": 331,
+    "reading": true
+  },
+  "oraciones_sanacion": {
+    "cover": [
+      "/assets/oraciones/texturas/portada/dorado.jpg"
+    ],
+    "coverWidth": 450,
+    "reading": true
+  },
+  "oraciones_sabiduria": {
+    "cover": [
+      "/assets/oraciones/texturas/portada/dorado.jpg"
+    ],
+    "coverWidth": 495,
+    "reading": true
+  },
+  "oraciones_bendecir": {
+    "reading": true
+  },
+  "oraciones_lasmanosdecristo": {
+    "reading": true
+  },
+  "oraciones_bendiciones": {
+    "cover": [
+      "/assets/oraciones/texturas/portada/dorado.jpg"
+    ],
+    "coverWidth": 500,
+    "reading": true
+  },
+  "oraciones_misericordia": {
+    "cover": [
+      "/assets/oraciones/texturas/portada/dorado.jpg"
+    ],
+    "coverWidth": 400,
+    "reading": true
+  },
+  "oraciones_candado": {
+    "cover": [
+      "/assets/oraciones/texturas/portada/dorado.jpg"
+    ],
+    "coverWidth": 400,
+    "reading": true
+  },
+  "oraciones_celticasanacion": {
+    "reading": true
+  },
+  "oraciones_perdon": {
+    "reading": true
+  },
+  "oraciones_arcangeles": {
+    "cover": [
+      "/assets/oraciones/texturas/portada/dorado.jpg"
+    ],
+    "coverWidth": 436,
+    "reading": true
+  },
+  "oraciones_estados": {
+    "reading": true
+  },
+  "oraciones_reflexion": {
+    "cover": [
+      "/assets/oraciones/texturas/portada/dorado.jpg"
+    ],
+    "coverWidth": 600,
+    "reading": true
+  },
+  "oraciones_madreteresa": {
+    "cover": [
+      "/assets/oraciones/texturas/portada/dorado.jpg"
+    ],
+    "coverWidth": 400,
+    "reading": true
+  },
+  "oraciones_nodigaspadre": {
+    "cover": [
+      "/assets/oraciones/texturas/portada/dorado.jpg"
+    ],
+    "coverWidth": 600,
+    "reading": true
+  },
+  "oraciones_sietelogos": {
+    "cover": [
+      "/assets/oraciones/texturas/portada/dorado.jpg"
+    ],
+    "coverWidth": 600,
+    "reading": true
+  },
+  "oraciones_afirmacion": {
+    "reading": true
+  },
+  "oraciones_desanacion": {
+    "reading": true
+  },
+  "oraciones_oracionuniversal": {
+    "reading": true
+  },
+  "oraciones_onu": {
+    "cover": [
+      "/assets/oraciones/texturas/imagenes-oraciones/stripcadenabrillante.jpg",
+      "/assets/oraciones/texturas/portada/dorado.jpg"
+    ],
+    "coverWidth": 510,
+    "reading": true
+  },
+  "oraciones_oracionmundial": {
+    "reading": true
+  },
+  "oraciones_solares": {
+    "cover": [
+      "/assets/oraciones/texturas/portada/dorado.jpg"
+    ],
+    "coverWidth": 640,
+    "reading": true
+  },
+  "oraciones_plegariauniversal": {
+    "reading": true
+  },
+  "oraciones_soloporhoy": {
+    "cover": [
+      "/assets/oraciones/texturas/portada/dorado.jpg"
+    ],
+    "coverWidth": 650,
+    "reading": true
+  },
+  "oraciones_pazdelmundo": {
+    "cover": [
+      "/assets/oraciones/texturas/portada/dorado.jpg"
+    ],
+    "coverWidth": 443,
+    "reading": true
+  },
+  "oraciones_porlatierra": {
+    "cover": [
+      "/assets/oraciones/texturas/portada/dorado.jpg"
+    ],
+    "coverWidth": 624,
+    "reading": true
+  },
+  "oraciones_masoneria": {
+    "cover": [
+      "/assets/oraciones/texturas/portada/dorado.jpg"
+    ],
+    "coverWidth": 600,
+    "reading": true
+  },
+  "oraciones_oracion_meditacion": {
+    "reading": true
+  }
+}

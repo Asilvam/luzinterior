@@ -3,6 +3,7 @@ import PrayerNavigation from "../components/PrayerNavigation.astro";
 import OriginalPageEye from "../components/OriginalPageEye.astro";
 import SiteLayout from "../layouts/SiteLayout.astro";
 import links from "../content/prayer-links.json";
+import "../styles/restoration-pilot.css";
 import "../styles/prayer.css";
 ---
 
@@ -63,15 +64,20 @@ import "../styles/prayer.css";
           />
         </header>
 
-        <nav class="prayers-directory" aria-label="Índice de oraciones">
-          <ul>
-            {links.map((link) => (
-              <li>
-                <a href={link.href}>{link.label}</a>
-              </li>
-            ))}
-          </ul>
-        </nav>
+        <div class="prayers-directory-frame prayer-reading-frame">
+          <nav
+            class="prayers-directory prayer-reading-panel"
+            aria-label="Índice de oraciones"
+          >
+            <ul>
+              {links.map((link) => (
+                <li>
+                  <a href={link.href}>{link.label}</a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        </div>
         <PrayerNavigation />
       </div>
     </div>

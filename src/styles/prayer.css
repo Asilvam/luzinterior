@@ -60,12 +60,10 @@
   margin: 0.4rem auto 1.5rem;
 }
 
-.prayers-directory {
+.prayers-directory-frame {
+  box-sizing: border-box;
   width: min(100%, 62rem);
-  margin: 0 auto;
-  padding: 1.5rem clamp(0.8rem, 3vw, 2rem);
-  border: 2px solid #517990;
-  background: #79b6d2 url("/assets/oraciones/fondo-lectura.jpg") repeat;
+  margin-inline: auto;
 }
 
 .prayers-directory h2 {

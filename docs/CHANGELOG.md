@@ -1,5 +1,29 @@
 # Registro de cambios
 
+## 2026-12-14 — Preferencia de música
+
+- La música se activa con una acción del visitante. La preferencia se guarda en el navegador y se aplica al reproductor de cada página. Si se bloquea la reproducción automática, el botón permite iniciarla manualmente. Silenciar detiene la música y conserva el estado al navegar.
+
+## 2026-12-14 — Marcos interiores de Oraciones
+
+- Se restituyeron los marcos de portada en 31 ilustraciones y los marcos interiores en 58 páginas, además del índice y el Salmo 91. La asignación se comprobó contra las tablas decorativas del HTML original. Se conservaron por separado las variantes doradas y azules.
+- El título, el reproductor y el acceso al original quedan encima del marco de lectura. Los adornos sueltos conservan su tratamiento gráfico.
+
+## 2026-12-14 — Composición de La Gran Invocación
+
+- El cartel conserva su posición encima del título y recupera el marco dorado. El separador gráfico sigue al título. La introducción aprovecha el espacio que ocupaban los dos anuncios laterales del original.
+
+## 2026-12-14 — Marcos y fondos de Tarea Personal y Oraciones
+
+- Las 29 lecturas doradas recuperan el marco de lectura, el texto centrado y el directorio inferior separado. El reproductor sigue arriba, junto al acceso al original.
+- Se recuperan texturas interiores por lectura en 26 páginas de Tarea Personal, incluida «Cristianismo». En algunas se ajustó el contraste sobre el fondo original. La textura animada de «Concepto de Dios» se usa en versión fija.
+- En Oraciones se recupera el centrado en 58 páginas con ese patrón en el respaldo. El texto corrido con alineaciones mixtas conserva una lectura alineada al inicio.
+- En «Mahatma Ghandi» se usó una textura verificada de la misma composición porque falta la capa más interna. Las texturas referenciadas por «El Tetragrammaton» y «Cadena de Oración por las víctimas de terremotos» no están en el respaldo y siguen pendientes.
+
+## 2026-12-14 — Composición original de Bienvenida
+
+- Bienvenida recupera el borde de rombos, el relieve verde, los filetes y la textura dorada continua. Restituye el orden de «FIAT LUX», los separadores solares y el texto centrado, con márgenes adaptables y una versión estática del sol para la preferencia de movimiento reducido.
+
 ## 2026-12-02 — Auditoría estática
 
 - Censo y análisis estático de solo lectura; Joomla contabilizado por separado.

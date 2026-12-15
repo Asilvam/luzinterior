@@ -120,6 +120,31 @@
   font-size: clamp(1.0625rem, 1rem + 0.3vw, 1.1875rem);
   line-height: 1.65;
 }
+.prayer-reading-frame {
+  margin-block: clamp(1rem, 2.5vw, 2rem);
+  padding: clamp(0.25rem, 0.8vw, 0.625rem);
+  border: 1px solid #9b8c57;
+  background: #ae995f url("/assets/oraciones/texturas/portada/dorado.jpg")
+    repeat;
+}
+
+.prayer-reading-panel {
+  box-sizing: border-box;
+  padding: clamp(0.65rem, 2.5vw, 1.75rem);
+  border: clamp(2px, 0.45vw, 6px) solid transparent;
+  background: var(
+    --prayer-panel,
+    #79b6d2 url("/assets/oraciones/texturas/portada/bkgcadena.jpg") repeat
+  );
+  background-clip: padding-box;
+  border-image: url("/assets/oraciones/texturas/portada/enrejado.jpg") 5 round;
+  box-shadow: inset 0 0 0 1px #687780;
+}
+
+.prayer-text-centered {
+  text-align: center;
+}
+
 .prayer-reading .pilot-prayer-text img {
   max-block-size: 24rem;
   object-fit: contain;

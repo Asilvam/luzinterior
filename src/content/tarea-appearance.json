@@ -1,0 +1,155 @@
+{
+  "cuidaelverbo": {
+    "frame": "/assets/tarea/lecturas/tarea/ad-special-ltstrip.jpg",
+    "panel": "/assets/tarea/lecturas/tarea/ad-special-tile.jpg",
+    "ink": "#130d08",
+    "alignment": "center"
+  },
+  "aforismos": {
+    "frame": "/assets/tarea/lecturas/tarea/washtheworld-lttile.jpg",
+    "panel": "/assets/tarea/lecturas/tarea/washtheworld-lttile.jpg",
+    "ink": "#2D1BA0",
+    "alignment": "center"
+  },
+  "conceptodios": {
+    "frame": "/assets/tarea/lecturas/tarea/goldstrip.jpg",
+    "panel": "/assets/tarea/lecturas/tarea/animatedtile.png",
+    "ink": "#FDF0A6",
+    "alignment": "start"
+  },
+  "comunidad_cristiana": {
+    "frame": "/assets/tarea/lecturas/tarea/dorado.jpg",
+    "panel": "/assets/tarea/lecturas/tarea/bluetile.jpg",
+    "ink": "#eef7fb",
+    "alignment": "center",
+    "shade": "rgb(12 30 48 / 22%)"
+  },
+  "sendero": {
+    "frame": "/assets/tarea/lecturas/tarea/camino/roadstrip.jpg",
+    "panel": "/assets/tarea/lecturas/tarea/camino/roadtile.jpg",
+    "ink": "#ECC693",
+    "alignment": "center"
+  },
+  "limpiezaaura": {
+    "frame": "/assets/tarea/lecturas/tarea/biblestrip2.jpg",
+    "panel": "/assets/tarea/lecturas/tarea/biblebg.jpg",
+    "ink": "#713e17",
+    "alignment": "center"
+  },
+  "oraciondon": {
+    "frame": "/assets/tarea/lecturas/tarea/oracion/windowcopper.jpg",
+    "panel": "/assets/tarea/lecturas/tarea/oracion/wordsoflifetile.jpg",
+    "ink": "#ffe29b",
+    "alignment": "center"
+  },
+  "papusylaesfinge": {
+    "frame": "/assets/tarea/lecturas/tarea/goldstrip.jpg",
+    "panel": "/assets/tarea/lecturas/tarea/washtheworld-lttile.jpg",
+    "ink": "#665631",
+    "alignment": "center"
+  },
+  "ylosgrupos": {
+    "frame": "/assets/tarea/lecturas/tarea/goldstrip.jpg",
+    "panel": "/assets/tarea/lecturas/tarea/washtheworld-lttile.jpg",
+    "ink": "#665631",
+    "alignment": "center"
+  },
+  "papusociedadteosofica": {
+    "frame": "/assets/tarea/lecturas/tarea/goldstrip.jpg",
+    "panel": "/assets/tarea/lecturas/tarea/washtheworld-lttile.jpg",
+    "ink": "#665631",
+    "alignment": "center"
+  },
+  "angelguarda": {
+    "frame": "/assets/tarea/lecturas/angeles/comingstorm-ltstrip.jpg",
+    "panel": "/assets/tarea/lecturas/angeles/comingstorm-toptile.jpg",
+    "ink": "#FFFFFF",
+    "alignment": "center",
+    "shade": "rgb(12 27 37 / 32%)"
+  },
+  "obligaciones": {
+    "frame": "/assets/tarea/lecturas/tarea/myladystrip2.jpg",
+    "panel": "/assets/tarea/lecturas/tarea/myladytile.jpg",
+    "ink": "#ffda99",
+    "alignment": "center"
+  },
+  "ghandi": {
+    "frame": "/assets/tarea/lecturas/tarea/gnosis1.jpg",
+    "panel": "/assets/tarea/lecturas/tarea/gnosistile.jpg",
+    "ink": "#FFFFFF",
+    "alignment": "center"
+  },
+  "lasfuentes": {
+    "frame": "/assets/tarea/lecturas/tarea/energias/gliterplateado.gif",
+    "panel": "/assets/tarea/lecturas/tarea/energias/bkg.jpg",
+    "ink": "#FFFFFF",
+    "alignment": "center"
+  },
+  "solsticio": {
+    "frame": "/assets/tarea/lecturas/solsticio/firstsnow-strip.jpg",
+    "panel": "/assets/tarea/lecturas/solsticio/firstsnow-toptile.jpg",
+    "ink": "#FFFFFF",
+    "alignment": "center",
+    "shade": "rgb(17 27 43 / 30%)"
+  },
+  "lasenda": {
+    "frame": "/assets/tarea/lecturas/tarea/corazonstrip.jpg",
+    "panel": "/assets/tarea/lecturas/tarea/corazonbkg.jpg",
+    "ink": "#D6C684",
+    "alignment": "center"
+  },
+  "kybalion": {
+    "frame": "/assets/tarea/lecturas/tarea/bybalionstriprallado.jpg",
+    "panel": "/assets/tarea/lecturas/tarea/kybalionbkg.jpg",
+    "ink": "#D9D9FF",
+    "alignment": "center"
+  },
+  "laevolucion": {
+    "frame": "/assets/tarea/lecturas/tarea/azulstrip.jpg",
+    "panel": "/assets/tarea/lecturas/profecias/azultile.jpg",
+    "ink": "#D9E2FF",
+    "alignment": "start"
+  },
+  "estadosdeconciencia": {
+    "frame": "/assets/tarea/lecturas/profecias/gristrip.jpg",
+    "panel": "/assets/tarea/lecturas/profecias/bkgclaro.jpg",
+    "ink": "#3C3C3C",
+    "alignment": "center"
+  },
+  "quincereglas": {
+    "frame": "/assets/tarea/lecturas/tarea/azulstrip.jpg",
+    "panel": "/assets/tarea/lecturas/profecias/azultile.jpg",
+    "ink": "#D9E2FF",
+    "alignment": "center"
+  },
+  "krisnamurti": {
+    "frame": "/assets/tarea/lecturas/profecias/gristrip.jpg",
+    "panel": "/assets/tarea/lecturas/profecias/bkgclaro.jpg",
+    "ink": "#3C3C3C",
+    "alignment": "center"
+  },
+  "espiritu": {
+    "frame": "/assets/tarea/lecturas/tarea/corazonstrip.jpg",
+    "panel": "/assets/tarea/lecturas/tarea/corazonbkg.jpg",
+    "ink": "#A0DAE0",
+    "alignment": "center"
+  },
+  "laverdad": {
+    "frame": "/assets/tarea/lecturas/profecias/gristrip.jpg",
+    "panel": "/assets/tarea/lecturas/profecias/bkgclaro.jpg",
+    "ink": "#403419",
+    "alignment": "center"
+  },
+  "elverdadero": {
+    "frame": "/assets/tarea/lecturas/tarea/azulstrip.jpg",
+    "panel": "/assets/tarea/lecturas/profecias/azultile.jpg",
+    "ink": "#D9E2FF",
+    "alignment": "start"
+  },
+  "elpoder": {
+    "frame": "/assets/tarea/lecturas/tarea/pensamientostrip.jpg",
+    "panel": "/assets/tarea/lecturas/tarea/pensamientobkg.jpg",
+    "ink": "#D6C684",
+    "alignment": "center"
+  }
+}

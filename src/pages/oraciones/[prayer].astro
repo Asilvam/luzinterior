@@ -3,6 +3,8 @@ import PrayerNavigation from "../../components/PrayerNavigation.astro";
 import OriginalPageEye from "../../components/OriginalPageEye.astro";
 import { prayerAppearance } from "../../content/prayer-appearance";
 import SiteLayout from "../../layouts/SiteLayout.astro";
+import centeredPrayers from "../../content/prayer-centered.json";
+import frames from "../../content/prayer-frames.json";
 import prayers from "../../content/restored-prayers.json";
 import "../../styles/restoration-pilot.css";
 
@@ -14,6 +16,11 @@ export function getStaticPaths() {
 }
 
 const { prayer } = Astro.props;
+const frame = new Map(Object.entries(frames)).get(prayer.slug);
+const cover = frame && "cover" in frame ? frame.cover : [];
+const coverWidth =
+  frame && "coverWidth" in frame ? frame.coverWidth : undefined;
+const hasReadingFrame = frame && "reading" in frame && frame.reading;
 const isCollection = prayer.slug.startsWith("index_");
 // Inline formatting can sit between breaks copied from the original tables.
 let content = prayer.content.replace(
@@ -34,7 +41,10 @@ const appearance = prayerAppearance(Astro.url.pathname);
 >
   <main
     id="contenido"
-    class="pilot-reading pilot-prayer"
+    class:list={[
+      "pilot-reading pilot-prayer",
+      { "prayer-welcome": prayer.slug === "oraciones_bienvenida" },
+    ]}
     style={appearance.frame}
   >
     <div class="pilot-frame">
@@ -73,11 +83,27 @@ const appearance = prayerAppearance(Astro.url.pathname);
               </div>
             ) : (
               prayer.image && (
-                <img
-                  class="prayer-reading-cover"
-                  src={prayer.image}
-                  alt={`Ilustración original de ${prayer.title}`}
-                />
+                <div
+                  class:list={{ "prayer-cover-framed": cover.length > 0 }}
+                  style={
+                    cover.length > 0 && {
+                      "--cover-outer": `url("${cover[0]}")`,
+                      ...(cover[1] && {
+                        "--cover-inner": `url("${cover[1]}")`,
+                      }),
+                    }
+                  }
+                >
+                  <img
+                    class:list={[
+                      "prayer-reading-cover",
+                      { "prayer-cover-inset": cover.length > 1 },
+                    ]}
+                    src={prayer.image}
+                    width={coverWidth}
+                    alt={`Ilustración original de ${prayer.title}`}
+                  />
+                </div>
               )
             )}
             {prayer.banner ? (
@@ -86,6 +112,15 @@ const appearance = prayerAppearance(Astro.url.pathname);
               </h1>
             ) : (
               <h1 class="prayer-reading-title">{prayer.title}</h1>
+            )}
+            {prayer.openingDivider && (
+              <img
+                class="prayer-opening-divider"
+                src={prayer.openingDivider}
+                alt=""
+                width="335"
+                height="66"
+              />
             )}
             {!prayer.audio && (
               <div class="original-page-tools">
@@ -103,7 +138,21 @@ const appearance = prayerAppearance(Astro.url.pathname);
                 <OriginalPageEye />
               </div>
             )}
-            <div class="pilot-prayer-text" set:html={content} />
+            <div class:list={{ "prayer-reading-frame": hasReadingFrame }}>
+              <div class:list={{ "prayer-reading-panel": hasReadingFrame }}>
+                <div
+                  class:list={[
+                    "pilot-prayer-text",
+                    {
+                      "prayer-text-centered": centeredPrayers.includes(
+                        prayer.slug,
+                      ),
+                    },
+                  ]}
+                  set:html={content}
+                />
+              </div>
+            </div>
             <PrayerNavigation />
           </article>
         </div>
@@ -111,3 +160,50 @@ const appearance = prayerAppearance(Astro.url.pathname);
     </div>
   </main>
 </SiteLayout>
+
+<style>
+  .prayer-welcome .pilot-frame {
+    padding: clamp(0.5rem, 3vw, 1.875rem);
+  }
+
+  .prayer-welcome .pilot-frame-middle {
+    padding: clamp(0.25rem, 1vw, 0.625rem);
+    border: 1px solid #3c3422;
+  }
+
+  .prayer-welcome .pilot-frame-inner {
+    padding: clamp(0.5rem, 3vw, 1.875rem);
+    background: var(--prayer-panel);
+  }
+
+  .prayer-welcome .prayer-reading {
+    border: 1px solid #727a92;
+  }
+
+  .prayer-cover-framed {
+    --cover-padding: clamp(0.25rem, 1vw, 0.625rem);
+    box-sizing: border-box;
+    width: fit-content;
+    max-width: 100%;
+    margin: 0.75rem auto 1.25rem;
+    padding: var(--cover-padding);
+    border: 1px solid #786743;
+    background: var(--cover-outer) repeat;
+  }
+
+  .prayer-cover-framed .prayer-reading-cover {
+    margin: 0 auto;
+    max-block-size: none;
+  }
+
+  .prayer-cover-framed .prayer-cover-inset {
+    box-sizing: content-box;
+    max-inline-size: calc(100% - 2 * var(--cover-padding));
+    padding: var(--cover-padding);
+    background: var(--cover-inner) repeat;
+  }
+
+  .pilot-reading .prayer-opening-divider {
+    margin-block: 0.5rem 1rem;
+  }
+</style>

@@ -1,6 +1,7 @@
 ---
 import OriginalPageEye from "../../components/OriginalPageEye.astro";
 import SiteLayout from "../../layouts/SiteLayout.astro";
+import appearances from "../../content/tarea-appearance.json";
 import readings from "../../content/tarea-readings.json";
 import "../../styles/restoration-pilot.css";
 
@@ -16,15 +17,22 @@ const isChristianity = reading.slug === "cristianismo";
 const isGoldReading = reading.background?.endsWith(
   "/cv-eveningstudy-bottomtile.jpg",
 );
+const appearance = new Map(Object.entries(appearances)).get(reading.slug);
+const wallpaper = reading.background
+  ? `#988033 url("${reading.background}") repeat`
+  : undefined;
+const panelShade =
+  appearance && "shade" in appearance ? appearance.shade : null;
 const artwork = "/assets/tarea/lecturas/paz/";
-// Keep the original opening illustrations together above the player.
+// The gold layouts sometimes wrap their title image in bold markup.
+const content = isGoldReading
+  ? reading.content.replace(/<b>(<img\b[^>]*>)<\/b>/g, "$1")
+  : reading.content;
 const opening =
-  reading.content.match(
+  content.match(
     /^(?:\s|<span class="prayer-paragraph-gap" aria-hidden="true"><\/span>|<img\b[^>]*>|<div class="restored-art-row (?:paired|flanked)">(?:<img\b[^>]*>)+<\/div>)+/,
   )?.[0] ?? "";
-const openingImages = [
-  ...reading.content.matchAll(/<img\b[^>]*src="([^"]+)"/gi),
-]
+const openingImages = [...content.matchAll(/<img\b[^>]*src="([^"]+)"/gi)]
   .slice(0, 7)
   .map((match) => match[1]);
 const hasOpeningTitle = openingImages.some((src) => {
@@ -34,16 +42,31 @@ const hasOpeningTitle = openingImages.some((src) => {
     !/^titulo_tarea\./i.test(filename)
   );
 });
-const christianityText = reading.content.indexOf("<b> C</b>uando en el siglo");
-const body = reading.content.slice(
+const christianityText = content.indexOf("<b> C</b>uando en el siglo");
+const body = content.slice(
   isChristianity && christianityText >= 0 ? christianityText : opening.length,
 );
+const relatedStart = isGoldReading
+  ? body.indexOf('<nav class="tarea-related"')
+  : -1;
+const relatedBar =
+  relatedStart >= 0
+    ? [
+        ...body
+          .slice(0, relatedStart)
+          .matchAll(/<img\b[^>]*cv-eveningstudy-bar\.jpg[^>]*>/g),
+      ].at(-1)
+    : undefined;
+const footerStart = relatedBar?.index ?? relatedStart;
+const readingText = footerStart >= 0 ? body.slice(0, footerStart) : body;
+const readingFooter = footerStart >= 0 ? body.slice(footerStart) : "";
 ---
 
 <SiteLayout
   title={reading.title + " · Luz Interior"}
   description={reading.title + ", en Tarea Personal."}
   theme="night"
+  wallpaper={wallpaper}
   chrome={isChristianity ? "christianity" : "tarea"}
 >
   <main
@@ -56,9 +79,12 @@ const body = reading.content.slice(
       },
     ]}
     style={
-      reading.background
-        ? { backgroundImage: `url('${reading.background}')` }
-        : undefined
+      appearance && {
+        "--frame-outer": `#988033 url("${appearance.frame}") repeat`,
+        "--tarea-panel": `${panelShade ? `linear-gradient(${panelShade}, ${panelShade}), ` : ""}url("${appearance.panel}") repeat`,
+        "--tarea-ink": appearance.ink,
+        "--tarea-align": appearance.alignment,
+      }
     }
   >
     <div class="pilot-frame">
@@ -123,10 +149,16 @@ const body = reading.content.slice(
         <div
           class:list={[
             "pilot-prayer-text",
-            { "christianity-framed-text": isChristianity },
+            {
+              "christianity-framed-text": isChristianity,
+              "tarea-gold-text": isGoldReading,
+            },
           ]}
-          set:html={body}
+          set:html={readingText}
         />
+        {readingFooter && (
+          <div class="tarea-reading-footer" set:html={readingFooter} />
+        )}
       </article>
     </div>
   </main>
@@ -134,17 +166,17 @@ const body = reading.content.slice(
 <style>
   .tarea-reading {
     --frame-outer: #988033 url("/assets/tarea/cv-eveningstudy-strip.jpg");
-    background-color: #988033;
-    color: #382b13;
+    color: var(--tarea-ink, #382b13);
   }
   article {
-    background: #f8ecc0;
+    background: var(--tarea-panel, #f8ecc0);
   }
   .pilot-audio {
     margin-block: 0 1.5rem;
   }
   .pilot-prayer-text {
     overflow-wrap: anywhere;
+    text-align: var(--tarea-align, start);
   }
   .pilot-prayer-text :global(.tarea-graphic-nav) {
     display: grid;
@@ -163,11 +195,12 @@ const body = reading.content.slice(
     }
   }
   .tarea-christianity {
-    --frame-outer: #24454b;
+    --frame-outer: #24454b url("/assets/tarea/lecturas/paz/pianostripdark.jpg")
+      repeat;
     color: #c6e0e8;
   }
   .tarea-christianity article {
-    background: #17383e;
+    background: #17383e url("/assets/tarea/lecturas/paz/pianomuted.jpg") repeat;
     border-color: #6a919a;
   }
   .christianity-opening img {
@@ -260,17 +293,33 @@ const body = reading.content.slice(
   }
   .tarea-gold-reading article {
     background: #988033 url("/assets/tarea/cv-eveningstudy-toptile.jpg") repeat;
-    color: #fff1c3;
+    color: #fdf0a6;
     border-color: #fbe573;
     text-shadow: 0 1px 2px #4d3514;
   }
   .tarea-gold-reading .pilot-prayer-text {
-    max-inline-size: 72ch;
+    max-inline-size: 88ch;
+    text-align: center;
+    line-height: 1.5;
   }
-  .pilot-prayer-text :global(.tarea-related) {
+  .tarea-gold-reading .tarea-gold-text {
+    max-inline-size: 100%;
+    padding: clamp(0.85rem, 3vw, 2rem);
+    border: 4px double #fbe573;
+    background:
+      url("/assets/tarea/cv-eveningstudy-toptile.jpg") repeat padding-box,
+      url("/assets/tarea/cv-eveningstudy-linestrip.jpg") repeat border-box;
+  }
+  .tarea-reading-footer {
+    margin-block-start: clamp(1.25rem, 3vw, 2.5rem);
+  }
+  .tarea-reading-footer :global(.prayer-paragraph-gap) {
+    block-size: 0.4em;
+  }
+  :is(.pilot-prayer-text, .tarea-reading-footer) :global(.tarea-related) {
     margin-block: 1.5rem;
   }
-  .pilot-prayer-text :global(.tarea-related ul) {
+  :is(.pilot-prayer-text, .tarea-reading-footer) :global(.tarea-related ul) {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr));
     list-style: none;
@@ -280,7 +329,7 @@ const body = reading.content.slice(
     border: 1px solid currentColor;
     text-align: center;
   }
-  .pilot-prayer-text :global(.tarea-related a) {
+  :is(.pilot-prayer-text, .tarea-reading-footer) :global(.tarea-related a) {
     display: grid;
     place-items: center;
     min-height: 44px;

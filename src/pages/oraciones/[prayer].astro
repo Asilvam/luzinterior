@@ -30,6 +30,22 @@ let content = prayer.content.replace(
     '<span class="prayer-paragraph-gap" aria-hidden="true"></span>',
 );
 content = content.replace(/^(?:\s|<br>)+|(?:\s|<br>)+$/g, "");
+const isElementales = prayer.slug === "index_elementales";
+let secondaryTitles = "";
+let credits = "";
+if (isElementales) {
+  const opening = content.match(/^(?:<img\b[^>]*elementales_titulo[^>]*>\s*<span class="prayer-paragraph-gap" aria-hidden="true"><\/span>){2}/);
+  if (opening) {
+    secondaryTitles = opening[0];
+    content = content.slice(opening[0].length);
+  }
+  const creditStart = content.indexOf('<img src="/assets/piloto/oraciones/Fairy-Glen-TM-Logo.jpg"');
+  if (creditStart >= 0) {
+    credits = content.slice(creditStart);
+    content = content.slice(0, creditStart).replace(/<b>\s*<strong>[\s\S]*$/, "");
+  }
+  content = content.replace(/(<img\b[^>]*FairyGlenFloat\.gif[^>]*>)\s*(<a\b[^>]*>[^<]+<\/a>)/g, '<div class="elemental-link">$1$2</div>');
+}
 const appearance = prayerAppearance(Astro.url.pathname);
 ---
 
@@ -43,7 +59,7 @@ const appearance = prayerAppearance(Astro.url.pathname);
     id="contenido"
     class:list={[
       "pilot-reading pilot-prayer",
-      { "prayer-welcome": prayer.slug === "oraciones_bienvenida" },
+      { "prayer-welcome": prayer.slug === "oraciones_bienvenida", "prayer-elementales": isElementales },
     ]}
     style={appearance.frame}
   >
@@ -113,6 +129,7 @@ const appearance = prayerAppearance(Astro.url.pathname);
             ) : (
               <h1 class="prayer-reading-title">{prayer.title}</h1>
             )}
+            {secondaryTitles && <div class="elemental-titles" set:html={secondaryTitles} />}
             {prayer.openingDivider && (
               <img
                 class="prayer-opening-divider"
@@ -154,6 +171,7 @@ const appearance = prayerAppearance(Astro.url.pathname);
               </div>
             </div>
             <PrayerNavigation />
+            {credits && <footer class="elemental-credits" set:html={credits} />}
           </article>
         </div>
       </div>
@@ -162,6 +180,36 @@ const appearance = prayerAppearance(Astro.url.pathname);
 </SiteLayout>
 
 <style>
+  .prayer-elementales .prayer-reading-frame {
+    background: var(--frame-outer);
+    border-color: #879da9;
+  }
+  .prayer-elementales .prayer-reading-panel {
+    border-image: none;
+    border-color: #879da9;
+    box-shadow: none;
+    background: #263744;
+    color: #e4eef5;
+  }
+  .elemental-titles :global(img) {
+    margin: 0.5rem auto;
+  }
+  .elemental-titles :global(.prayer-paragraph-gap) { display: none; }
+  .prayer-elementales :global(.elemental-link) {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    min-height: 44px;
+  }
+  .prayer-elementales :global(.elemental-link img) {
+    flex: 0 0 auto;
+    max-width: 2rem;
+    margin: 0;
+  }
+  .prayer-elementales :global(.elemental-link a) { color: #fff1c5; }
+  .elemental-credits { margin-block-start: 1.5rem; }
+
   .prayer-welcome .pilot-frame {
     padding: clamp(0.5rem, 3vw, 1.875rem);
   }

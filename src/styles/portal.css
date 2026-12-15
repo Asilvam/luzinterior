@@ -52,7 +52,7 @@
 }
 
 .portal-title img {
-  width: min(100%, 385px);
+  max-width: 100%;
   height: auto;
 }
 
@@ -62,7 +62,7 @@
 }
 
 .portal-lotus {
-  width: min(65vw, 272px);
+  width: min(100%, 65vw, 272px);
   margin: 0 auto 0.6rem;
 }
 

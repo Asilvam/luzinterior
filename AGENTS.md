@@ -13,3 +13,7 @@ Audio centrado después de título o imagen y antes de lectura; primera reproduc
 Validar contenido, recursos, enlaces, proporciones, responsive, teclado, foco, semántica, contraste, movimiento reducido, audio, rendimiento y SEO. No afirmar pruebas no realizadas.
 
 Consultar [contexto](docs/CONTEXT.md), [decisiones](docs/DECISIONS.md), [roadmap](docs/ROADMAP.md), [infraestructura](docs/INFRASTRUCTURE.md), [despliegue](docs/DEPLOY-CPANEL.md) e [historia](docs/history/README.md). [Instrucciones históricas](docs/history/AGENTS-INITIAL.md).
+
+## Prompts de trabajo
+
+Consultar [RESTORATION-PROMPTS.md](docs/RESTORATION-PROMPTS.md) para ejecutar las auditorías y fases de restauración aprobadas.

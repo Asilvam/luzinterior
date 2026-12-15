@@ -201,12 +201,12 @@
     0 18px 44px rgb(0 0 0 / 40%);
 }
 
-.entrance-frame img {
+.entrance-frame > img {
   width: min(100%, 581px);
   border: 2px solid #704b21;
 }
 
-.entrance-frame a {
+.entrance-frame > a {
   padding: 0.7rem 1.5rem;
   border: 2px solid #d2b466;
   color: #f9e8b9;
@@ -217,7 +217,7 @@
   text-decoration: none;
 }
 
-.entrance-frame a:hover {
+.entrance-frame > a:hover {
   background: #245939;
 }
 

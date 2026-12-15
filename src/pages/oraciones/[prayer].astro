@@ -66,7 +66,7 @@ const appearance = prayerAppearance(Astro.url.pathname);
                       0,
                     ) + "px",
                   "--art-columns": prayer.coverPair
-                    .map((part) => part.width + "fr")
+                    .map((part) => `minmax(0, ${part.width}fr)`)
                     .join(" "),
                 }}
               >

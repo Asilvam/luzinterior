@@ -400,14 +400,14 @@
     "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
   },
   "/oraciones/index_elementales/": {
-    "wallpaper": "/assets/oraciones/texturas/oraciones_nuevas2/Fairy_Glen_Blue_Tile.jpg",
-    "base": "#627480",
-    "ink": "#AECDE3",
-    "panel": "/assets/oraciones/texturas/oraciones_nuevas2/Fairy_Glen_Blue_Tile.jpg",
-    "panelColor": "#303e49",
-    "outer": "/assets/oraciones/texturas/oraciones_nuevas2/Fairy_Glen_Dark_Strip.jpg",
-    "middle": "/assets/oraciones/texturas/oraciones_nuevas2/Fairy_Glen_Light_Strip.jpg",
-    "inner": "/assets/oraciones/texturas/oraciones_nuevas2/Fairy_Glen_Light_Strip.jpg"
+    "wallpaper": "/assets/oraciones/texturas/portada/bkgtilefondo.jpg",
+    "base": "#5F9FC5",
+    "ink": "#141826",
+    "panel": "/assets/oraciones/texturas/portada/bkgcadena.jpg",
+    "panelColor": "#79b6d2",
+    "outer": "/assets/oraciones/texturas/portada/dorado.jpg",
+    "middle": "/assets/oraciones/texturas/portada/enrejado.jpg",
+    "inner": "/assets/oraciones/texturas/portada/oracionstrip.jpg"
   },
   "/oraciones/oraciones_lasmanosdecristo/": {
     "wallpaper": "/assets/oraciones/texturas/portada/bkgtilefondo.jpg",

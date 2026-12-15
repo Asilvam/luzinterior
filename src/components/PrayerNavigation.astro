@@ -15,7 +15,7 @@ const links = new Map(Object.entries(navigation)).get(path);
         <li>
           {href ? (
             <a href={href}>
-              {src ? <img src={src} alt={label} loading="lazy" /> : label}
+              {src ? <img src={src} alt={label} loading="lazy" /> : <span class="navigation-label">{label}</span>}
             </a>
           ) : (
             src && <img src={src} alt={label} loading="lazy" />
@@ -44,6 +44,18 @@ const links = new Map(Object.entries(navigation)).get(path);
     min-height: 44px;
     place-items: center;
     color: inherit;
+  }
+
+  .navigation-label {
+    display: grid;
+    place-items: center;
+    min-height: 44px;
+    padding: 0.35rem 0.65rem;
+    color: #fff5d6;
+    background: #24384a;
+    border-radius: 3px;
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
   }
 
   img {

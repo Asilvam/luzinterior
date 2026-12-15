@@ -29,7 +29,6 @@
 .prayers-cover {
   width: min(100%, 700px);
   margin: 0 auto 1.5rem;
-  border: 3px solid #38556c;
 }
 
 .prayers-header blockquote {

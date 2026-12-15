@@ -866,23 +866,23 @@
   ],
   "/oraciones/index_elementales/": [
     {
-      "src": null,
-      "label": "Index",
+      "src": "/assets/oraciones/navegacion/inicio.gif",
+      "label": "Inicio",
       "href": "/luz-interior/"
     },
     {
-      "src": null,
-      "label": "Menú de Oraciones",
+      "src": "/assets/oraciones/navegacion/volver.gif",
+      "label": "Volver",
       "href": "/oraciones/"
     },
     {
-      "src": null,
+      "src": "/assets/oraciones/navegacion/seguir.gif",
       "label": "Seguir",
       "href": "/oraciones/oraciones_lasmanosdecristo/"
     },
     {
-      "src": null,
-      "label": "Mail",
+      "src": "/assets/oraciones/navegacion/correo.gif",
+      "label": "Correo",
       "href": "mailto:info@amonra.cl"
     }
   ],

@@ -231,7 +231,7 @@ const readingFooter = footerStart >= 0 ? body.slice(footerStart) : "";
   }
   .pilot-prayer-text :global(.christianity-closing-ornaments) {
     display: grid;
-    grid-template-columns: 1fr auto 1fr;
+    grid-template-columns: minmax(0, 1fr) minmax(0, auto) minmax(0, 1fr);
     align-items: center;
     gap: 0.75rem;
     margin-block: 0.5rem;

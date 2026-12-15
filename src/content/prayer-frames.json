@@ -305,5 +305,8 @@
   },
   "oraciones_oracion_meditacion": {
     "reading": true
+  },
+  "index_elementales": {
+    "reading": true
   }
 }
